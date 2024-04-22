@@ -1,6 +1,5 @@
-# The web UI  
+# Theme manager
 ----
-## Theme manager
 - Theme selector
     - Theme
     - Rotation
@@ -8,3 +7,9 @@
 - Theme uploader
     - Upload theme zip file
 - Theme description
+
+# Theme configuration
+----
+# Theme editor (N/A)
+----
+coming soon
