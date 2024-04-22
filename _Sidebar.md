@@ -1,3 +1,3 @@
-- [First steps](https://github.com/V0r-T3x/fancygotchi/wiki/First-steps)  
-- [The Web UI](https://github.com/V0r-T3x/fancygotchi/wiki/The-Web-UI)
-- [Theme options](https://github.com/V0r-T3x/fancygotchi/wiki/Theme-options)    
+- # [First steps](https://github.com/V0r-T3x/fancygotchi/wiki/First-steps)  
+- # [The Web UI](https://github.com/V0r-T3x/fancygotchi/wiki/The-Web-UI)
+- # [Theme options](https://github.com/V0r-T3x/fancygotchi/wiki/Theme-options)    
