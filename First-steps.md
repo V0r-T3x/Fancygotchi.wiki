@@ -1,6 +1,5 @@
-# First steps  
+# Configuration  
 ----
-## Configuration  
 
 - The first step is to configure the display you are using and `fs.memory.mounts.data.size = "50M"`. Fancygotchi can be configured at this step, but if no initial configuration is set, the default theme will be loaded. The theme can be changed in the web UI later.
 ```
