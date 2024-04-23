@@ -5,7 +5,7 @@
 ```
 ui.fps = 1 #<-- need to have an higher value than 0.0
 
-ui.display.enabled = true #<-- need to be true for Fancygotchi even in headless mode
+ui.display.enabled = true #<-- Can be use at false for an headless mode
 ui.display.rotation = 0
 ui.display.type = "displayhatmini" #<-- select your display (this will select the resolution type if in headless mode)
 
