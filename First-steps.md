@@ -1,5 +1,14 @@
 # Configuration  
 ----
+- Fancygotchi will mostly auto-configure itself. It will add its default configuration inside `/etc/pwnagotchi/config.toml`.
+```
+main.plugins.Fancygotchi.rotation = 0
+main.plugins.Fancygotchi.theme = "" # The empty bracket will load the default theme
+```
+- If the zram size is under 50M, Fancygotchi will adjust it to 50M.
+```
+fs.memory.mounts.data.size = "50M"
+```
 - You need to configure your display, and for a better result set an higher fps.
 ```
 ui.fps = 1 #<-- need to have an higher value than 0.0
@@ -33,10 +42,9 @@ cp /home/pi/Fancygotchi.py /usr/local/share/pwnagotchi/custom-plugins/Fancygotch
 ```
 sudo service pwnagotchi restart
 ```
-- Go to the pwnagotchi web UI to enable the plugin. At the first load, the pwnagotchi will restart and the default theme will be loaded.
+- Go to the pwnagotchi web UI to enable the plugin. At the first load, Fancygotchi will inject a minimal code inside the pwnagotchi core to gain control of the UI. The pwnagotchi will restart itself to apply the modification.
 
 - Congratulation, Fancygotchi is now installed. 
-
 
 ***
 
