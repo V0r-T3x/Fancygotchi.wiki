@@ -109,7 +109,7 @@ Every widget can have those basic options.
 ## Text & LabeledValue  
 - `text_font`: A custom font can be use for this specific widget.
 - `text_font_size`: A custom font size can be use for this specific widget.
-- `text_offset`: A custom font offset can be use for this specific widget.
+- `size_offset`: A custom font offset can be use for this specific widget.
 - `icon`: `true` or `false`
   - for `Text`: It will can be used to enable the custom `face` image, the custom `friend_face` image (WIP) or a random custom `aps` image (WIP).
   - for `LabaledValue`: It will be use to enable the custom label icon (for images or font awesome icons). The `label` will be used as reference for the custom icon source.
