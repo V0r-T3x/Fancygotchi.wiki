@@ -19,7 +19,19 @@ The first section is the Theme manager section.
 - Interactive description that updates based on the selected theme.  
 ## Theme uploader (4.)  
 - Upload Theme Zip File: Upload a new theme in ZIP format for installation.   
-
+```
+zip file
+└── theme folder name (e.g.: cyber
+    ├── resolutions folder (e.g.: 320x240)
+    │   ├── config-h.toml
+    │   └── config-v.toml
+    ├── img folder
+    │   ├── [images files]
+    │   └── icons folder
+    │       └── favicon.png
+    ├── style.css
+    └── info.json
+```
 
 # Theme configuration (WIP)  
 ----
