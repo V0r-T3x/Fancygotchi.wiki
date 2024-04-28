@@ -38,7 +38,7 @@ theme folder name (e.g.: cyber
 
 # General options
 ----
-This start with `[theme.options]`.  
+This start with `[theme.options]`.   
 - `stealth_mode = false` (WIP): If the stealth mode is enabled, this will hide every widget with a z-axis under 100.  
 - `fg_image` (WIP): Foreground image name.   
 ` bg_color`: Background colour. The colour can be a name colour, hexadecimal or RGBA colour tuple. 
@@ -80,6 +80,7 @@ Animated background gif name.
 
 # Development options
 ----
+This start with `[theme.dev]`.    
 - `refresh`: Specifies the frequency at which animated background frame the theme will refresh.
   - `-1`: The theme refresh is turned off.
   - `0` or positive integer: The theme will refresh every specified number of frames.
@@ -92,14 +93,39 @@ Animated background gif name.
   - `true`: Debug mode is enabled, log only appear in the debug log.
   - `false`: Warning mode is enabled, log is appearing in the regular log as warnings.
 
-## Text
+# Widget options:  
+----
+This start with `[theme.widgets]`.  
 
-## LabeledValue
+## General widget options
+Every widget can have those basic options.
+- `position = []`:  
+  - [x,y] for Text, LabeledValue and bitmap.  
+  - [x,y,x1,y1] for Line, rect and filledrect.  
+- `color = []`: The color configuration determines the colour that will be applied to this widget elements. 
+  - If more than one colour is specified in the list, the text colour will cycle through the colours in the list.
+- `z_axis`: This option is used to sort widget on the canvas, and to define which widget will be visible in stealth mode (over 100).
+
+## Text & LabeledValue  
+- `text_font`: A custom font can be use for this specific widget.
+- `text_font_size`: A custom font size can be use for this specific widget.
+- `text_offset`: A custom font offset can be use for this specific widget.
+- `icon`: `true` or `false`
+  - for `Text`: It will can be used to enable the custom `face` image, the custom `friend_face` image (WIP) or a random custom `aps` image (WIP).
+  - for `LabaledValue`: It will be use to enable the custom label icon (for images or font awesome icons). The `label` will be used as reference for the custom icon source.
+### Text
+
+### LabeledValue  
 
 ## Line
+- `width`: The line width.  
 
 ## Bitmap
+- `path`: The relative file path from the img folder.  
 
-## rect
+## rect  
+Rect has no special options.  
 
-## filledrect
+## filledrect  
+Filletrect has no special options.  
+
