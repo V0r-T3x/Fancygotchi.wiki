@@ -128,6 +128,8 @@ Every widget can have those basic options.
 - `label`: This option is used to customize the label. It can be a text, an `icon` path, or a `font_awesome` symbol code.
 - `label_font`: A custom font can be use for this specific widget label.
 - `label_font_size`: A custom font size can be use for this specific widget label.
+- `label_spacing`: Spacing between the label and the text of this specific widget. The value can be negative.
+- `label_line_spacing`: Vertical spacing between the label and the text of this specific widget. The value can be negative.
 - `f_awesome`: If it is enabled, the label will use font_awesome. The symbol code is contained into the `label` value.
 - `f_awesome_size`: A custom font awesome size can be use for this specific widget label.
 
