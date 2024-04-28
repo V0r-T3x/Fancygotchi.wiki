@@ -1,3 +1,41 @@
+# Theme folder  
+----
+The theme folders needs to respect this folder tree architecture:
+```
+theme folder name (e.g.: cyber
+├── resolutions folder (e.g.: 320x240)
+│   ├── config-h.toml
+│   └── config-v.toml
+├── img folder
+│   ├── [images files]
+│   └── icons folder
+│       └── favicon.png
+├── fonts folder
+│   ├── [fonts files]
+├── style.css
+└── info.json
+```
+- Theme folder name: It is used as theme reference for the theme manager.
+- Resolution folder: The manager is using the display resolution to search for the configuration file in the theme folder.  
+  - config-h.toml: This is the horizontal theme configuration file (for rotation 0 or 180).
+  - config-v.toml: This is the vertical theme configuration file (for rotation 90 or 270).
+> Here's a non-exhaustive list of compatible displays and resolutions for Pwnagotchi:
+> <p align="center"><img src="https://private-user-images.githubusercontent.com/70115207/306469500-a1197aa9-7a63-4e54-9a0e-68c849dc25f1.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MTQzMTIyNTcsIm5iZiI6MTcxNDMxMTk1NywicGF0aCI6Ii83MDExNTIwNy8zMDY0Njk1MDAtYTExOTdhYTktN2E2My00ZTU0LTlhMGUtNjhjODQ5ZGMyNWYxLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDA0MjglMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwNDI4VDEzNDU1N1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTg1N2JlMTA4ZTg4ZmI0ZTk5OWVlM2ZlYzJjMzhjMTI2ZDUyZWMzOGExMGEyZjZlMTE4YTkyOTljYjRkODU4OWImWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.jrkBIyr2BkyDWS0gGJZFbabOMhJETl-Ykd50cQAGjJM"></img></p>
+- Img folder: It contain all image used by the theme. It can contain, background, foreground, faces, icons or any customs images for the theme.
+  - Icons folder: It can contain a `favicon.png` image used to customize the web browser favourite icon. It can contain custom icons for the theme.
+-Fonts folder: It contain the custom fonts files for the theme.
+- style.css: This css file is use to change the web UI style.
+- info.json: This json file is use for the theme description. It can contain credit or any useful information about the theme configuration. Here an example of the info file:
+```
+{
+  "author": "Author Name", 
+  "version": "1.0.0", # The version of the theme
+  "display": "displayhatmini", # Compatible displays with the theme
+  "plugins": "memtemp.py, bt-tether.py", # List of pre-configured plugins
+  "notes": "memtemp.py needs to be put in vertical mode" # Useful information about the theme
+}
+```
+
 # General options
 ----
 
