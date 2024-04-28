@@ -95,7 +95,7 @@ This start with `[theme.dev]`.
 
 # Widget options:  
 ----
-This start with `[theme.widgets]`.  
+This start with `[theme.widgets]`. If there is no custom widgets options, Fancygotchi will use the default value front the pwnagotchi UI and allocate defaults value for custom options.  
 
 ## General widget options
 Every widget can have those basic options.
@@ -113,9 +113,20 @@ Every widget can have those basic options.
 - `icon`: `true` or `false`
   - for `Text`: It will can be used to enable the custom `face` image, the custom `friend_face` image (WIP) or a random custom `aps` image (WIP).
   - for `LabaledValue`: It will be use to enable the custom label icon (for images or font awesome icons). The `label` will be used as reference for the custom icon source.
+- `icon_color`: If it is enabled, the icon will be tinted with the `color`.
+- `mask`: If it is enabled, the visible layer of the image will become a one colour mask.
+- `refine`: The factor used for zoom and mask cut.
+- `zoom`: The factor used to resize the icon image.
+- `image_type`: The image extension use. By default it is `png`.
 ### Text
-
+- `wrap`: If the text need to wrap or will be cut.
+- `max_length`: Define the text length of the widget.
 ### LabeledValue  
+- `label`: This option is used to customize the label. It can be a text, an `icon` path, or a `font_awesome` symbol code.
+- `label_font`: A custom font can be use for this specific widget label.
+- `label_font_size`: A custom font size can be use for this specific widget label.
+- `f_awesome`: If it is enabled, the label will use font_awesome. The symbol code is contained into the `label` value.
+- `f_awesome_size`: A custom font awesome size can be use for this specific widget label.
 
 ## Line
 - `width`: The line width.  
