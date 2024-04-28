@@ -117,6 +117,9 @@ Every widget can have those basic options.
 - `mask`: If it is enabled, the visible layer of the image will become a one colour mask.
 - `refine`: The factor used for zoom and mask cut.
 - `zoom`: The factor used to resize the icon image.
+  - `1`: The image stay at the same size.
+  - `under 1`: The image is smaller.
+  - `over 1`: The image is bigger.
 - `image_type`: The image extension use. By default it is `png`.
 ### Text
 - `wrap`: If the text need to wrap or will be cut.
