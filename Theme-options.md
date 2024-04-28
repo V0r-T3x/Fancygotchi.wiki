@@ -60,9 +60,9 @@ Animated background gif name.
 - `cursor`: Cursor symbol.
 - `friend_bars`: Friend bar gauge symbol.
 - `friend_no_bars`: Friend missing bar gauge symbol.
-- `main_text_color`: The main text colour configuration determines the colour that will be applied to all widget elements. 
+- `main_text_color = ['color1', 'color2']`: The main text colour configuration determines the colour that will be applied to all widget elements. 
   - If more than one colour is specified in the list, the text colour will cycle through the colours in the list.
-- `color_mode`: 
+- `color_mode = ['P','P']`: 
   - The first input in the list specifies the color mode for web images. 
   - The second input in the list specifies the color mode for hardware output.
   - It accepts PIL colour mode values:
