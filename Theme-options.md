@@ -38,9 +38,60 @@ theme folder name (e.g.: cyber
 
 # General options
 ----
+This start with `[theme.options]`.  
+- `stealth_mode = false` (WIP): If the stealth mode is enabled, this will hide every widget with a z-axis under 100.  
+- `fg_image` (WIP): Foreground image name.   
+` bg_color`: Background colour. The colour can be a name colour, hexadecimal or RGBA colour tuple. 
+- `bg_image`: Background image name.  
+- `bg_anim_image`:  
+Animated background gif name.  
+- `font_sizes`: Font sizes in this order: `[Bold, BoldSmall, Medium, Huge, BoldBig, Small]`  
 
-# Widgets options
+- Fonts options:   
+  - If a file extension is provided, the font file will be sourced from inside the theme's fonts folder.
+  - If there is no file extension specified, the system's default font files will be used.
+  - If the configuration value is an empty bracket, the default fonts will be used.
+- `font`: The UI general font.
+- `font_bold`: The UI general bold font.
+- `status_font`: The status font.
+- `font_awesome`: The font awesome file use for UI icons.
+- `label_spacing`: General label space.  
+- `size_offset`: Status font offset.  
+- `cursor`: Cursor symbol.
+- `friend_bars`: Friend bar gauge symbol.
+- `friend_no_bars`: Friend missing bar gauge symbol.
+- `main_text_color`: The main text colour configuration determines the colour that will be applied to all widget elements. 
+  - If more than one colour is specified in the list, the text colour will cycle through the colours in the list.
+- `color_mode`: 
+  - The first input in the list specifies the color mode for web images. 
+  - The second input in the list specifies the color mode for hardware output.
+  - It accepts PIL colour mode values:
+    1. `1`: 1-bit pixels, black and white, stored with one pixel per byte.
+    2. `L`: 8-bit pixels, grayscale.
+    3. `P`: 8-bit pixels, mapped to any other mode using a color palette.
+    4. `RGB`: 3x8-bit pixels, true color.
+    5. `RGBA`: 4x8-bit pixels, true color with transparency mask.
+    6. `CMYK`: 4x8-bit pixels, color separation.
+    7. `YCbCr`: 3x8-bit pixels, color video format.
+    8. `LAB`: 3x8-bit pixels, L*a*b color space.
+    9. `HSV`: 3x8-bit pixels, Hue, Saturation, Value color space.
+    10. `I`: 32-bit signed integer pixels.
+    11. `F`: 32-bit floating-point pixels.
+
+# Development options
 ----
+- `refresh`: Specifies the frequency at which animated background frame the theme will refresh.
+  - `-1`: The theme refresh is turned off.
+  - `0` or positive integer: The theme will refresh every specified number of frames.
+
+- `log`: Determines whether prompt logging is enabled.
+  - `true`: Prompt logging is enabled.
+  - `false`: Prompt logging is disabled.
+
+- `debug`: Determines if the messages log are shown in the regular log or only in debug mode.
+  - `true`: Debug mode is enabled, log only appear in the debug log.
+  - `false`: Warning mode is enabled, log is appearing in the regular log as warnings.
+
 ## Text
 
 ## LabeledValue
