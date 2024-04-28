@@ -1,14 +1,27 @@
-# Theme manager
+# Submenu (1.)  
 ----
-- Theme selector
-    - Theme
-    - Rotation
-    - Delete
-- Theme uploader
-    - Upload theme zip file
-- Theme description
+Fancygotchi web user interface is divided into different pages accessible with the submenu.  
+- Theme Manager: Navigate to the Theme Manager page to select your Pwnagotchi's appearance.  
+- Configuration: This section is actually a work in progress. The Configuration page will give you a way to adjust settings and preferences for your Fancygotchi theme.  
+- Theme Editor: This section is not actually available. but this will be a visual Theme Editor page to create or modify themes for your Pwnagotchi.  
+<p align="center"><img alt="webUI" src="https://github.com/V0r-T3x/Fancygotchi/assets/70115207/1a7ad7c2-293b-44a3-a576-d81c09abbf60" width="600px"></p>
 
-# Theme configuration
+# Theme manager  
+----
+The first section is the Theme manager section. 
+
+## Theme selector (2.)  
+- Theme: Choose from available themes. The default and active themes cannot be deleted.  
+- Adjust the rotation settings for selected themes.  
+  - Horizontal Mode: 0 or 180 degrees  
+  - Vertical Mode: 90 or 270 degrees  
+## Theme description (3.)  
+- Interactive description that updates based on the selected theme.  
+## Theme uploader (4.)  
+- Upload Theme Zip File: Upload a new theme in ZIP format for installation.   
+
+
+# Theme configuration (WIP)  
 ----
 # Theme editor (N/A)
 ----
