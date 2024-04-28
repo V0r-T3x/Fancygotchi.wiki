@@ -34,3 +34,6 @@
 ✅ Theme uploader and theme list refresh  
 ✅ Theme delete button  
 ✅ Theme description  
+✅ ZRam check and auto allocation 50M or more  
+
+and more to come...
