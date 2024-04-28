@@ -1,26 +1,31 @@
 # Configuration  
 ----
-- Fancygotchi will mostly auto-configure itself. It will add its default configuration inside `/etc/pwnagotchi/config.toml`.
+- Auto-Configuration: Fancygotchi primarily auto-configures itself, adding default settings to /etc/pwnagotchi/config.toml. You can customize the rotation and theme settings here:
 ```
 main.plugins.Fancygotchi.rotation = 0
 main.plugins.Fancygotchi.theme = "" # The empty bracket will load the default theme
 ```
-- If the zram size is under 50M, Fancygotchi will adjust it to 50M.
+Memory Mounts: Ensure that certain memory mounts are disabled to prevent conflicts, especially with zram, which may lead to errors. Adjust the settings as follows:
+```
+fs.memory.mounts.data.enabled = false
+fs.memory.mounts.data.zram = false
+```
+- If you choose to use zram and the size is set too low, Fancygotchi will automatically adjust it to 50M to prevent potential issues. Here's how to set the size:
 ```
 fs.memory.mounts.data.size = "50M"
 ```
-- You need to configure your display, and for a better result set an higher fps.
+- Display Configuration: Configure your display settings for optimal performance. Set a higher frames per second (fps) and enable the display:
 ```
-ui.fps = 1 #<-- need to have an higher value than 0.0
+ui.fps = 1 #<-- Set fps higher than 0
 
-ui.display.enabled = true #<-- Can be use at false for an headless mode
+ui.display.enabled = true # Enable display (can be set to false for headless mode)
 ui.display.rotation = 0
-ui.display.type = "displayhatmini" #<-- select your display (this will select the resolution type if in headless mode)
+ui.display.type = "displayhatmini" # Select your display type 
 ```
 
 # Install steps
 ## Online
-- Download the last Fancygotchi version with the terminal (Change the path for you custom plugins folder, the default one is generally `/usr/local/share/pwnagotchi/custom-plugins/`):  
+- Download the last Fancygotchi version with the terminal. Ensure to specify the correct path for your custom plugins folder (the default one is generally `/usr/local/share/pwnagotchi/custom-plugins/`):  
 ```
 curl -o /usr/local/share/pwnagotchi/custom-plugins/Fancygotchi.py -JL https://raw.githubusercontent.com/V0r-T3x/Fancygotchi/main/Fancygotchi.py
 ```
@@ -42,21 +47,21 @@ cp /home/pi/Fancygotchi.py /usr/local/share/pwnagotchi/custom-plugins/Fancygotch
 ```
 sudo service pwnagotchi restart
 ```
-- Go to the pwnagotchi web UI to enable the plugin. At the first load, Fancygotchi will inject a minimal code inside the pwnagotchi core to gain control of the UI. The pwnagotchi will restart itself to apply the modification.
+- Enable Plugin: Access the Pwnagotchi web UI to enable the Fancygotchi plugin. On the first load, Fancygotchi will inject minimal code into the Pwnagotchi core to gain UI control, and Pwnagotchi will restart to apply the modification.
 
 - Congratulation, Fancygotchi is now installed. 
 
 ***
 
 ## Alternative install
-- Add Fancygotchi inside the `/etc/pwnagotchi/config.toml` custom plugins repo list:
+- Custom Plugin Repo: Add Fancygotchi to the custom plugins repository list in /etc/pwnagotchi/config.toml:
 ```
 main.custom_plugin_repos = [
  "..."
  "https://github.com/V0r-T3x/Fancygotchi/archive/master.zip",
 ]
 ```
-- Update the plugins list in the terminal:
+- Update and Install: Update the plugins list in the terminal, then install Fancygotchi:
 ```
 sudo pwnagotchi plugins update
 ```
