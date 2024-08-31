@@ -231,6 +231,26 @@ Every widget can have those basic options.
 ### Text
 - `wrap`: If the text need to wrap or will be cut.
 - `max_length`: Define the text length of the widget.
+> Blank Text widget configuration:
+```
+# custom text
+[theme.widgets.widget_name]
+position = [0, 0]
+color = ["#000000", "#FFFFFF"]
+z_axis = 0
+text_font = ""
+text_font_size = 0
+size_offset = 0
+icon = false
+icon_color = false
+alpha = false
+mask = false
+refine = 150
+zoom = 1
+image_type = "png"
+wrap = false
+max_length = 0
+```
 ### LabeledValue  
 - `label`: This option is used to customize the label. It can be a text, an `icon` path, or a `font_awesome` symbol code.
 - `label_font`: A custom font can be use for this specific widget label.
@@ -239,9 +259,43 @@ Every widget can have those basic options.
 - `label_line_spacing`: Vertical spacing between the label and the text of this specific widget. The value can be negative.
 - `f_awesome`: If it is enabled, the label will use font_awesome. The symbol code is contained into the `label` value.
 - `f_awesome_size`: A custom font awesome size can be use for this specific widget label.
+> Blank LabeledValue widget configuration:
+```
+# custom labeled_value
+[theme.widgets.widget_name]
+position = [0, 0]
+color = ["#000000"]
+z_axis = 0
+text_font = ""
+text_font_size = 0
+size_offset = 0
+icon = false
+icon_color = false
+alpha = false
+mask = false
+refine = 150
+zoom = 1
+image_type = "png"
+label = ""
+label_font = ""
+label_font_size = 0
+label_spacing = 0
+label_line_spacing = 0
+f_awesome = false
+f_awesome_size = 0
+```
 
 ## Line
 - `width`: The line width.  
+> Blank Line widget configuration:
+```
+# custom line
+[theme.widgets.widget_name]
+position = [0, 0, 0, 0]
+color = ["#000000"]
+z_axis = 0
+width = 1
+```
 
 ## Bitmap
 - `icon`: If it is enabled, it will used a theme custom image instead of the original widget image.
@@ -266,63 +320,8 @@ Every widget can have those basic options.
   - `1`: The image stay at the same size.
   - `under 1`: The image is smaller.
   - `over 1`: The image is bigger.
-
-## rect  
-Rect has no special options.  
-
-## filledrect  
-Filledrect has no special options.  
-
-> Basic configuration for each widget types:
+> Blank Bitmap widget configuration:
 ```
-# custom text
-[theme.widgets.widget_name]
-position = [0, 0]
-color = ["#000000", "#FFFFFF"]
-z_axis = 0
-text_font = ""
-text_font_size = 0
-size_offset = 0
-icon = false
-icon_color = false
-alpha = false
-mask = false
-refine = 150
-zoom = 1
-image_type = "png"
-wrap = false
-max_length = 0
-
-# custom labeled_value
-[theme.widgets.widget_name]
-position = [0, 0]
-color = ["#000000"]
-z_axis = 0
-text_font = ""
-text_font_size = 0
-size_offset = 0
-icon = false
-icon_color = false
-alpha = false
-mask = false
-refine = 150
-zoom = 1
-image_type = "png"
-label = ""
-label_font = ""
-label_font_size = 0
-label_spacing = 0
-label_line_spacing = 0
-f_awesome = false
-f_awesome_size = 0
-
-# custom line
-[theme.widgets.widget_name]
-position = [0, 0, 0, 0]
-color = ["#000000"]
-z_axis = 0
-width = 1
-
 # custom bitmap
 [theme.widgets.widget_name]
 position = [0, 0]
@@ -334,13 +333,23 @@ alpha = false
 mask = false
 refine = 150
 zoom = 1
+```
 
-#custom rect
+## rect  
+Rect has no special options.  
+> Blank Rect widget configuration:
+```
+# custom rect
 [theme.widgets.widget_name]
 position = [0, 0, 0, 0]
 color = ["#000000"]
 z_axis = 0
+```
 
+## filledrect  
+Filledrect has no special options.  
+> Blank Filledrect widget configuration:
+```
 # custom filled_rect
 [theme.widgets.widget_name]
 position = [0, 0, 0, 0]
