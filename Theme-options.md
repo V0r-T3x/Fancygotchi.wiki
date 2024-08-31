@@ -2,7 +2,7 @@
 ----
 The theme folders needs to respect this folder tree architecture:
 ```
-theme folder name (e.g.: cyber
+theme folder name (e.g.: cyber)
 ├── resolutions folder (e.g.: 320x240)
 │   ├── config-h.toml
 │   └── config-v.toml
@@ -16,7 +16,7 @@ theme folder name (e.g.: cyber
 │   ├── friend_face folder 
 │   │   └── [friend face images files]
 │   ├── widgets folder 
-│   │   └── widget folder 
+│   │   └── widget folder (e.g.: bluetooth)   
 │   │       └── [widget images files]
 │   └── icons folder
 │       └── favicon.png
@@ -32,12 +32,17 @@ theme folder name (e.g.: cyber
 > Here's a non-exhaustive list of compatible displays and resolutions for Pwnagotchi:
 > <p align="center"><img src="https://github.com/user-attachments/assets/42e697e3-8dc6-4e26-ae24-133d394a0042"></img></p>
 - Img folder: It contain all image used by the theme. It can contain, background, foreground, faces, icons or any customs images for the theme.
-  - Icons folder: It can contain a `favicon.png` image used to customize the web browser favorite icon. It can contain custom icons for the theme.
-  - Bg folder: 
+  - Icons folder: It can contain a `favicon.png` image used to customize the web browser favourite icon. It can contain custom icons for the theme.
+  - Bg folder:
+    - Contains background and foreground images files for all the resolutions.
+    - Includes animated background gif images
   - Face folder:  
+    - Stores face images files used for the main Pwnagotchi face.  
   - Friend_face folder:  
+    - Contains friend face images files for representing other Pwnagotchi devices.
   - Widgets folder:  
-    - Widget folder:  
+    - Includes subfolders for each widget.
+    - Each widget subfolder contains specific image files for that widget.
 - Fonts folder: It contain the custom fonts files for the theme.
 - style.css: This css file is use to change the web UI style.
 - info.json: This json file is use for the theme description. It can contain credit or any useful information about the theme configuration. Here an example of the info file:
@@ -114,7 +119,7 @@ This start with `[theme.widgets]`. If there is no custom widgets options, Fancyg
 ## General widget options
 Every widget can have those basic options.
 - `position = []`:  
-  - [x,y] for Text, LabeledValue and bitmap. 
+  - `[x,y]` for Text, LabeledValue and bitmap. 
     - Numeric values are treated as direct pixel positions
     - Negative values are interpreted as offsets from the right or bottom edge
     - String expressions are evaluated using the keyword mapping and safe evaluation. A math formula can be used ((),+,-,/,*)
@@ -127,7 +132,7 @@ Every widget can have those basic options.
       - `w` for the widget's width.
 
       - Example of a complex positioning: `position = ["center - w/2", "bottom - h - 5"]`
-  - [x,y,w,h] for Line, rect and filledrect. 
+  - `[x,y,w,h]` for Line, rect and filledrect. 
     - The x and y represent the top-left corner of an element.  
     - The w (width) and h (height) define the element's dimensions (It handles percentage-based dimensions, converting them to pixel values based on the screen width and height).  
 - `color = []`: The color configuration determines the colour that will be applied to this widget elements. 
@@ -170,7 +175,19 @@ Every widget can have those basic options.
 
 ## Bitmap
 - `icon`: If it is enabled, it will used a theme custom image instead of the original widget image.
-custom icon source.
+    - The widget image subfolder can contain one image or multiple pair of images named with a number followed A and B. (e.g.: `1A.png` and `1B.png`)
+      - If only one image is provided, that image will be used regardless of the active image state in the pwnagotchi.
+      - If multiple images are provided, it need to respect the system logic.
+        - Reference Image (A version):
+          - The A version (e.g., 1A.png) serves as the reference image.
+          - It corresponds to the original image from the defined widget in pwnagotchi.
+          - Used to determine which custom B image should be loaded.
+        - Custom Image (B version):
+          - The B version (e.g., 1B.png) is the custom image provided by the theme.
+          - It replaces the original widget image when the corresponding state is active.
+        - Multiple States:
+          - The system supports multiple numbered states (2A, 2B, 3A, 3B, etc.).
+          - Each state pair (A and B) follows the same principle as the 1A and 1B images.
 - `icon_color`: If it is enabled, the icon will be tinted with the `color`.
 - `alpha`: If it is enabled, the light to white will become transparent.  
 - `mask`: If it is enabled, the visible layer of the image will become a one colour mask.
