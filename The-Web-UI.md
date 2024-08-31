@@ -26,6 +26,17 @@ zip file
     │   ├── config-h.toml
     │   └── config-v.toml
     ├── img folder
+    │   ├── bg folder 
+    │   │   ├── [background images files]
+    │   │   ├── [animated background gif images files]
+    │   │   └── [foreground images files]
+    │   ├── face folder 
+    │   │   └── [face images files]
+    │   ├── friend_face folder 
+    │   │   └── [friend face images files]
+    │   ├── widgets folder 
+    │   │   └── widget folder 
+    │   │       └── [widget images files]
     │   ├── [images files]
     │   └── icons folder
     │       └── favicon.png
