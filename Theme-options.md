@@ -273,3 +273,77 @@ Rect has no special options.
 ## filledrect  
 Filledrect has no special options.  
 
+> Basic configuration for each widget types:
+```
+# custom text
+[theme.widgets.widget_name]
+position = [0, 0]
+color = ["#000000", "#FFFFFF"]
+z_axis = 0
+text_font = ""
+text_font_size = 0
+size_offset = 0
+icon = false
+icon_color = false
+alpha = false
+mask = false
+refine = 150
+zoom = 1
+image_type = "png"
+wrap = false
+max_length = 0
+
+# custom labeled_value
+[theme.widgets.widget_name]
+position = [0, 0]
+color = ["#000000"]
+z_axis = 0
+text_font = ""
+text_font_size = 0
+size_offset = 0
+icon = false
+icon_color = false
+alpha = false
+mask = false
+refine = 150
+zoom = 1
+image_type = "png"
+label = ""
+label_font = ""
+label_font_size = 0
+label_spacing = 0
+label_line_spacing = 0
+f_awesome = false
+f_awesome_size = 0
+
+# custom line
+[theme.widgets.widget_name]
+position = [0, 0, 0, 0]
+color = ["#000000"]
+z_axis = 0
+width = 1
+
+# custom bitmap
+[theme.widgets.widget_name]
+position = [0, 0]
+color = ["#000000"]
+z_axis = 0
+icon = false
+icon_color = false
+alpha = false
+mask = false
+refine = 150
+zoom = 1
+
+#custom rect
+[theme.widgets.widget_name]
+position = [0, 0, 0, 0]
+color = ["#000000"]
+z_axis = 0
+
+# custom filled_rect
+[theme.widgets.widget_name]
+position = [0, 0, 0, 0]
+color = ["#000000"]
+z_axis = 0
+```
