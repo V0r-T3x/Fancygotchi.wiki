@@ -20,6 +20,7 @@
 ✅ (face map)all images faces are loaded into the faces GLOBAL, instead of loading each time from the from the SD card  
 ✅ Zoom feature to make icons or images bigger or smaller  
 ✅ Mask creation for image before conversion into 1bit  
+✅ Alpha option to make widget images white background to transparent
 ✅ Using resolution instead of display name in the theme folder tree  
 ✅ Trigger the fancy_change when any other plugin is enabled  
 ✅ Adding wrap option on any components.  
@@ -35,5 +36,8 @@
 ✅ Theme delete button  
 ✅ Theme description  
 ✅ ZRam check and auto allocation 50M or more  
+✅ Custom widget icon recognition and automatic switch for bitmap widget  
+✅ Face image name normalization (no case sensitive and -or _)  
+✅ Positioning system with keywords and formula  
 
 and more to come...
