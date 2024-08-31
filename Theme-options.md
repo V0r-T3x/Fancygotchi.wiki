@@ -125,6 +125,8 @@ Every widget can have those basic options.
       - `width` for the screen's width.
       - `h` for the widget's height.
       - `w` for the widget's width.
+
+      - Example of a complex positioning: `position = ["center - w/2", "bottom - h - 5"]`
   - [x,y,w,h] for Line, rect and filledrect. 
     - The x and y represent the top-left corner of an element.  
     - The w (width) and h (height) define the element's dimensions (It handles percentage-based dimensions, converting them to pixel values based on the screen width and height).  
