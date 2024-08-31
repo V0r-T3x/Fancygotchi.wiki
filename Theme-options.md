@@ -1,6 +1,11 @@
-# Theme folder  
-----
-The theme folders needs to respect this folder tree architecture:
+# Fancygotchi Theme Configuration Guide
+
+This document provides detailed instructions on how to structure and configure theme options for Fancygotchi plugins. It covers the required folder architecture, configuration files, and customizable options available for theme developers.
+
+## Theme Folder Structure
+
+The theme folder must adhere to the following structure:
+
 ```
 theme folder name (e.g.: cyber)
 ├── resolutions folder (e.g.: 320x240)
@@ -96,6 +101,56 @@ This start with `[theme.options]`.
     9. `HSV`: 3x8-bit pixels, Hue, Saturation, Value color space.
     10. `I`: 32-bit signed integer pixels.
     11. `F`: 32-bit floating-point pixels.
+> Default theme option configuration
+```
+[theme.options]
+stealth_mode = false
+fg_image = ''
+bg_color = 'black'
+bg_image = ''
+bg_anim_image = ''
+font_sizes = [10, 8, 10, 25, 25, 9]
+font = 'DejaVuSansMono'
+font_bold = 'DejaVuSansMono-Bold'
+status_font = 'DejaVuSansMono'
+font_awesome = ''
+size_offset = 5
+label_spacing = 9
+cursor = '❤'
+friend_bars = '▌'
+friend_no_bars = '│'
+main_text_color = ['lime']
+color_mode = ['P', 'P']
+```
+> Theme options example from cyber theme
+```
+[theme.options]
+stealth_mode = false
+fg_image = ''#'320x240hs.png'
+bg_color = 'black'
+bg_image = "320x240e-t-g.png"
+bg_anim_image = "320x240matrix.gif"
+# Bold, BoldSmall, Medium, Huge, BoldBig, Small
+font_sizes = [10, 8, 10, 55, 25, 9]
+font = 'DejaVuSansMono'
+font_bold = 'DejaVuSansMono-Bold.ttf'
+status_font = 'DejaVuSansMono'
+font_awesome = 'font-awesome-solid.otf'
+label_spacing = 9
+size_offset = 5
+
+cursor = '❤'
+friend_bars = '>'#'▌'
+friend_no_bars = '│'
+
+# if the full color or animated full color is enabled
+# the main color will have priority on all text color
+main_text_color = []
+
+# To define which type of image will be saved 
+# 1, L, P, RGB, RGBA, LAB,...
+color_mode = ['P', 'P']
+```
 
 # Development options
 ----
@@ -111,6 +166,20 @@ This start with `[theme.dev]`.
 - `debug`: Determines if the messages log are shown in the regular log or only in debug mode.
   - `true`: Debug mode is enabled, log only appear in the debug log.
   - `false`: Warning mode is enabled, log is appearing in the regular log as warnings.
+
+```
+[theme.dev]
+# Which frame the theme will refresh
+refresh = -1
+
+# if prompt log or not
+log = true
+
+# Show log
+# true = debug
+# false = warning
+debug = false
+```
 
 # Widget options:  
 ----
