@@ -37,7 +37,7 @@ theme folder name (e.g.: cyber
   - Face folder:  
   - Friend_face folder:  
   - Widgets folder:  
-        - Widget folder:  
+    - Widget folder:  
 - Fonts folder: It contain the custom fonts files for the theme.
 - style.css: This css file is use to change the web UI style.
 - info.json: This json file is use for the theme description. It can contain credit or any useful information about the theme configuration. Here an example of the info file:
@@ -56,10 +56,9 @@ theme folder name (e.g.: cyber
 This start with `[theme.options]`.   
 - `stealth_mode = false` (WIP): If the stealth mode is enabled, this will hide every widget with a z-axis under 100.  
 - `fg_image` (WIP): Foreground image name.   
-` bg_color`: Background colour. The colour can be a name colour, hexadecimal or RGBA colour tuple. 
+- `bg_color`: Background colour. The colour can be a name colour, hexadecimal or RGBA colour tuple. 
 - `bg_image`: Background image name.  
-- `bg_anim_image`:  
-Animated background gif name.  
+- `bg_anim_image`: Animated background gif name.  
 - `font_sizes`: Font sizes in this order: `[Bold, BoldSmall, Medium, Huge, BoldBig, Small]`  
 
 - Fonts options:   
@@ -115,8 +114,20 @@ This start with `[theme.widgets]`. If there is no custom widgets options, Fancyg
 ## General widget options
 Every widget can have those basic options.
 - `position = []`:  
-  - [x,y] for Text, LabeledValue and bitmap.  
-  - [x,y,x1,y1] for Line, rect and filledrect.  
+  - [x,y] for Text, LabeledValue and bitmap. 
+    - Numeric values are treated as direct pixel positions
+    - Negative values are interpreted as offsets from the right or bottom edge
+    - String expressions are evaluated using the keyword mapping and safe evaluation. A math formula can be used ((),+,-,/,*)
+      - `top`, `bottom` edges of the screen for the y axis.
+      - `right`, `left` edges of the screen for the x axis.
+      - `center` of the screen for x and y axis.
+      - `height` for the screen's height.
+      - `width` for the screen's width.
+      - `h` for the widget's height.
+      - `w` for the widget's width.
+  - [x,y,w,h] for Line, rect and filledrect. 
+    - The x and y represent the top-left corner of an element.  
+    - The w (width) and h (height) define the element's dimensions (It handles percentage-based dimensions, converting them to pixel values based on the screen width and height).  
 - `color = []`: The color configuration determines the colour that will be applied to this widget elements. 
   - If more than one colour is specified in the list, the text colour will cycle through the colours in the list.
 - `z_axis`: This option is used to sort widget on the canvas, and to define which widget will be visible in stealth mode (over 100).
@@ -129,6 +140,7 @@ Every widget can have those basic options.
   - for `Text`: It will can be used to enable the custom `face` image, the custom `friend_face` image (WIP) or a random custom `aps` image (WIP).
   - for `LabaledValue`: It will be use to enable the custom label icon (for images or font awesome icons). The `label` will be used as reference for the custom icon source.
 - `icon_color`: If it is enabled, the icon will be tinted with the `color`.
+- `alpha`: If it is enabled, the light to white will become transparent.  
 - `mask`: If it is enabled, the visible layer of the image will become a one colour mask.
 - `refine`: The factor used for zoom and mask cut.
 - `zoom`: The factor used to resize the icon image.
@@ -152,11 +164,20 @@ Every widget can have those basic options.
 - `width`: The line width.  
 
 ## Bitmap
-- `path`: The relative file path from the img folder.  
+- `icon`: If it is enabled, it will used a theme custom image instead of the original widget image.
+custom icon source.
+- `icon_color`: If it is enabled, the icon will be tinted with the `color`.
+- `alpha`: If it is enabled, the light to white will become transparent.  
+- `mask`: If it is enabled, the visible layer of the image will become a one colour mask.
+- `refine`: The factor used for zoom and mask cut.
+- `zoom`: The factor used to resize the icon image.
+  - `1`: The image stay at the same size.
+  - `under 1`: The image is smaller.
+  - `over 1`: The image is bigger.
 
 ## rect  
 Rect has no special options.  
 
 ## filledrect  
-Filletrect has no special options.  
+Filledrect has no special options.  
 
