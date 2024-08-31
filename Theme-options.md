@@ -131,6 +131,9 @@ Every widget can have those basic options.
 - `color = []`: The color configuration determines the colour that will be applied to this widget elements. 
   - If more than one colour is specified in the list, the text colour will cycle through the colours in the list.
 - `z_axis`: This option is used to sort widget on the canvas, and to define which widget will be visible in stealth mode (over 100).
+  - Higher z-axis values place elements on top of those with lower values.  
+  - Widgets with negative or zero z-axis values are removed from the drawing list.  
+  - When stealth mode is enabled, widgets with z-axis values below 100 are not drawn. 
 
 ## Text & LabeledValue  
 - `text_font`: A custom font can be use for this specific widget.
