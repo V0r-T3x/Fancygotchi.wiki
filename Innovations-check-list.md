@@ -38,8 +38,8 @@
 ✅ Custom widget icon recognition and automatic switch for bitmap widget  
 ✅ Face image name normalization (no case sensitive and -or _)  
 ✅ Positioning system with keywords and formula  
-✅ Theme zip exporter
-✅ Universal configuration file
+✅ Theme zip exporter  
+✅ Universal configuration file  
 
 and more to come...
 
