@@ -1,7 +1,7 @@
 # Advanced documentation
 ----
 
-##The partial refresh:
+## The partial refresh:
 
 Other plugins can affect Fancygotchi. An event can be triggered from the `on_ui_setup` or `on_ui_update` with the next command:
 ```
