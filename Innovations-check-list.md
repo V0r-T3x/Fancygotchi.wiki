@@ -39,6 +39,7 @@
 ✅ Face image name normalization (no case sensitive and -or _)  
 ✅ Positioning system with keywords and formula  
 ✅ Theme zip exporter
+✅ Universal configuration file
 
 and more to come...
 
