@@ -42,3 +42,26 @@
 ✅ Theme zip exporter
 
 and more to come...
+
+To Do/ projects
+
+✔️ Theme web editor  
+
+✔️ finishing stealth mode  
+✔️ adding the partial refresh   
+✔️ mapping for friend face  
+✔️ APs image randomizer  
+
+✔️ option for an single "universal config file" to fit on any resolution  
+
+✔️ theme zip exporter  
+
+✔️ Linking a voice file to change the text depending of the theme.  
+
+✔️ Custom sub menu sugg.  
+
+✔️ Components switcher sugg  
+
+✔️ Theme downloader from github  
+
+✔️ Adding a "second screen" layer under the foreground image to use by plugin to prompt new infos by creating a new image sugg.  
