@@ -218,7 +218,7 @@ Every widget can have those basic options.
 - `size_offset`: A custom font offset can be use for this specific widget.
 - `icon`: `true` or `false`
   - for `Text`: It will can be used to enable the custom `face` image, the custom `friend_face` image (WIP) or a random custom `aps` image (WIP).
-  - for `LabaledValue`: It will be use to enable the custom label icon (for images or font awesome icons). The `label` will be used as reference for the custom icon source.
+  - for `LabaledValue`: It will be use to enable the custom label icon (for images or font awesome icons). The `label` will be used as reference for the custom icon source. (If an image is used, the label should contain the image name from the `/themes/theme_name/img/widgets/widget_name/`: `label = "image.png"`. If font awesome is used, the label should contain the character reference: `label = "f293"`)
 - `icon_color`: If it is enabled, the icon will be tinted with the `color`.
 - `alpha`: If it is enabled, the light to white will become transparent.  
 - `mask`: If it is enabled, the visible layer of the image will become a one colour mask.
@@ -252,12 +252,12 @@ wrap = false
 max_length = 0
 ```
 ### LabeledValue  
-- `label`: This option is used to customize the label. It can be a text, an `icon` path, or a `font_awesome` symbol code.
+- `label`: This option is used to customize the label. It can be a text, an `icon` name (e.g.: `label = "image.png"), or a `font_awesome` symbol code (e.g.: `label = "f293").
 - `label_font`: A custom font can be use for this specific widget label.
 - `label_font_size`: A custom font size can be use for this specific widget label.
 - `label_spacing`: Spacing between the label and the text of this specific widget. The value can be negative.
 - `label_line_spacing`: Vertical spacing between the label and the text of this specific widget. The value can be negative.
-- `f_awesome`: If it is enabled, the label will use font_awesome. The symbol code is contained into the `label` value.
+- `f_awesome`: If it is enabled, the label will use font_awesome. The symbol code is contained into the `label` value (e.g.: `label = "f293"). The icon option need to be enabled to use the font awesome feature.
 - `f_awesome_size`: A custom font awesome size can be use for this specific widget label.
 > Blank LabeledValue widget configuration:
 ```
