@@ -9,8 +9,8 @@ The theme folder must adhere to the following structure:
 ```
 theme folder name (e.g.: cyber)
 ├── resolutions folder (e.g.: 320x240)
-│   ├── config-h.toml
-│   └── config-v.toml
+│   ├── [config-h.toml]
+│   └── [config-v.toml]
 ├── img folder
 │   ├── bg folder 
 │   │   ├── [background images files]
@@ -24,11 +24,11 @@ theme folder name (e.g.: cyber)
 │   │   └── widget folder (e.g.: bluetooth)   
 │   │       └── [widget images files]
 │   └── icons folder
-│       └── favicon.png
+│       └── [favicon.png]
 ├── fonts folder
-│   ├── [fonts files]
-├── style.css
-└── info.json
+│   └── [fonts files]
+├── [style.css]
+└── [info.json]
 ```
 - Theme folder name: It is used as theme reference for the theme manager.
 - Resolution folder: The manager is using the display resolution to search for the configuration file in the theme folder.  
