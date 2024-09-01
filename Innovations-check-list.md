@@ -39,5 +39,6 @@
 ✅ Custom widget icon recognition and automatic switch for bitmap widget  
 ✅ Face image name normalization (no case sensitive and -or _)  
 ✅ Positioning system with keywords and formula  
+✅ Theme zip exporter
 
 and more to come...
