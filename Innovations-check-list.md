@@ -40,6 +40,7 @@
 ✅ Positioning system with keywords and formula  
 ✅ Theme zip exporter  
 ✅ Universal configuration file  
+✅ Mapping for friend face 
 
 and more to come...
 
@@ -48,7 +49,6 @@ To Do/ projects
 ✔️ Theme web editor  
 ✔️ finishing stealth mode  
 ✔️ adding the partial refresh   
-✔️ mapping for friend face  
 ✔️ APs image randomizer  
 ✔️ option for an single "universal config file" to fit on any resolution  
 ✔️ Linking a voice file to change the text depending of the theme.  
