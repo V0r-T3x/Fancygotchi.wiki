@@ -10,7 +10,6 @@
 ✅ linking new config file  
 ✅ jumping between theme  
 ✅ linking icon feature  
-✅ Stealth mode  
 ✅ horizontal/vertical mode with rotation  
 ✅ adding background color with alpha channel  
 ✅ adding the animated background   
