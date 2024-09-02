@@ -21,10 +21,13 @@ The first section is the Theme manager section.
 - Upload Theme Zip File: Upload a new theme in ZIP format for installation.   
 ```
 zip file
-└── theme folder name (e.g.: cyber
-    ├── resolutions folder (e.g.: 320x240)
-    │   ├── config-h.toml
-    │   └── config-v.toml
+└── theme folder name (e.g.: cyber)
+    ├── config folder
+    │   ├── [config-h.toml] or [config.toml]
+    │   ├── [config-v.toml]
+    │   └── resolutions folder (e.g.: 320x240)
+    │       ├── [config-h.toml]
+    │       └── [config-v.toml]
     ├── img folder
     │   ├── bg folder 
     │   │   ├── [background images files]
@@ -35,13 +38,14 @@ zip file
     │   ├── friend_face folder 
     │   │   └── [friend face images files]
     │   ├── widgets folder 
-    │   │   └── widget folder 
+    │   │   └── widget folder (e.g.: bluetooth)   
     │   │       └── [widget images files]
-    │   ├── [images files]
     │   └── icons folder
-    │       └── favicon.png
-    ├── style.css
-    └── info.json
+    │       └── [favicon.png]
+    ├── fonts folder
+    │   └── [fonts files]
+    ├── [style.css]
+    └── [info.json]
 ```
 
 # Theme configuration (WIP)  
