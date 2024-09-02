@@ -40,11 +40,11 @@
 ✅ Positioning system with keywords and formula  
 ✅ Theme zip exporter  
 ✅ Universal configuration file  
-✅ Mapping for friend face 
-✅ Invert colour options for icons
-and more to come...
+✅ Mapping for friend face  
+✅ Invert colour options for icons  
+and more to come...  
 
-To Do/ projects
+To Do/ projects  
 -------
 ✔️ Theme web editor  
 ✔️ finishing stealth mode    
