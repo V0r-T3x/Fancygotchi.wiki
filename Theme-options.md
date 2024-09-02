@@ -8,9 +8,12 @@ The theme folder must adhere to the following structure:
 
 ```
 theme folder name (e.g.: cyber)
-├── resolutions folder (e.g.: 320x240)
-│   ├── [config-h.toml]
-│   └── [config-v.toml]
+├── config folder
+│   ├── [config-h.toml] or [config.toml]
+│   ├── [config-v.toml]
+│   └── resolutions folder (e.g.: 320x240)
+│       ├── [config-h.toml]
+│       └── [config-v.toml]
 ├── img folder
 │   ├── bg folder 
 │   │   ├── [background images files]
@@ -31,7 +34,14 @@ theme folder name (e.g.: cyber)
 └── [info.json]
 ```
 - Theme folder name: It is used as theme reference for the theme manager.
-- Resolution folder: The manager is using the display resolution to search for the configuration file in the theme folder.  
+- Configuration folder: The theme selector first checks for configuration files in the main config folder of the theme.
+  - If there's only one .toml file in this folder, it uses that for all orientations.
+  - If there are specific 'config-v.toml' and 'config-h.toml' files, it selects the appropriate one based on the rotation (vertical or horizontal).
+  - If neither of the above cases apply, it looks for a configuration file in a size-specific folder (e.g., '800x480').
+  - Within the resolution folder:
+    - If there's only one .toml file, it uses that for both orientations.
+    - If there are multiple files, it selects based on the orientation ('config-v.toml' or 'config-h.toml').
+    - If no matching configuration file is found in any of these locations, it falls back to the default theme settings. 
   - config-h.toml: This is the horizontal theme configuration file (for rotation 0 or 180).
   - config-v.toml: This is the vertical theme configuration file (for rotation 90 or 270).
 > Here's a non-exhaustive list of compatible displays and resolutions for Pwnagotchi:
