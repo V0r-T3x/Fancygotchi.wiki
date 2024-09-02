@@ -47,10 +47,8 @@ and more to come...
 To Do/ projects
 -------
 ✔️ Theme web editor  
-✔️ finishing stealth mode  
-✔️ adding the partial refresh   
-✔️ APs image randomizer  
-✔️ option for an single "universal config file" to fit on any resolution  
+✔️ finishing stealth mode    
+✔️ APs image randomizer   
 ✔️ Linking a voice file to change the text depending of the theme.  
 ✔️ Custom sub menu sugg.  
 ✔️ Components switcher sugg  
