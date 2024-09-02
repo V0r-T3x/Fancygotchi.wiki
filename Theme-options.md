@@ -77,6 +77,11 @@ This start with `[theme.options]`.
 - `stealth_mode = false` (WIP): If the stealth mode is enabled, this will hide every widget with a z-axis under 100.  
 - `fg_image` (WIP): Foreground image name.   
 - `bg_color`: Background colour. The colour can be a name colour, hexadecimal or RGBA colour tuple. 
+  - colour name (e.g.: 'lime')
+  - hexadecimal colour (e.g.: '#FFFFFF')
+  - RGBA tupple (e.g: [0,0,0,0])
+    - [0,0,0,0] = fully transparent
+    - [0,0,0,255] = full opacity
 - `bg_image`: Background image name.  
 - `bg_anim_image`: Animated background gif name.  
 - `font_sizes`: Font sizes in this order: `[Bold, BoldSmall, Medium, Huge, BoldBig, Small]`  
