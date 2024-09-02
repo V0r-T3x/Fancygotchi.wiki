@@ -41,7 +41,7 @@
 ✅ Theme zip exporter  
 ✅ Universal configuration file  
 ✅ Mapping for friend face 
-
+✅ Invert colour options for icons
 and more to come...
 
 To Do/ projects
