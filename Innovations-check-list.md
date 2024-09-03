@@ -46,7 +46,7 @@ and more to come...
 
 To Do/ projects  
 -------
-✔️ Default template exporter
+✔️ Default template exporter  
 ✔️ Theme web editor  
 ✔️ finishing stealth mode    
 ✔️ APs image randomizer   
