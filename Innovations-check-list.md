@@ -42,6 +42,7 @@
 ✅ Universal configuration file  
 ✅ Mapping for friend face  
 ✅ Invert colour options for icons  
+✅ Theme creator with all default value   
 and more to come...  
 
 To Do/ projects  
