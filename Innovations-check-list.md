@@ -43,16 +43,18 @@
 ✅ Mapping for friend face  
 ✅ Invert colour options for icons  
 ✅ Theme creator with all default value   
+✅ Web Ui theme config editor (basic)   
+✅ Copy theme  
+✅ Rename theme  
 and more to come...  
 
-To Do/ projects  
+To Do / projects / Ideas 
 -------
-✔️ Default template exporter  
 ✔️ Theme web editor  
 ✔️ finishing stealth mode    
 ✔️ APs image randomizer   
 ✔️ Linking a voice file to change the text depending of the theme.  
 ✔️ Custom sub menu sugg.  
-✔️ Components switcher sugg  
+✔️ Components switcher sugg   
 ✔️ Theme downloader from github  
 ✔️ Adding a "second screen" layer under the foreground image to use by plugin to prompt new infos by creating a new image sugg.  
