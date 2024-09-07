@@ -1,9 +1,9 @@
 # Features  
 ✅ hack the core, verify the hack every load, restart one time after hack  
-    ✅ auto-update protection  
-✅ hack view file to export image  
-✅ hack state.py file to consult any widget attributes  
-✅ Protect the RSA key  
+  - ✅ auto-update protection    
+  - ✅ hack view file to export image  
+  - ✅ hack state.py file to consult any widget attributes  
+  - ✅ Protect the RSA key  
   
 ✅ Animated background  
 ✅ css link - icon change *  
@@ -44,8 +44,10 @@
 ✅ Invert colour options for icons  
 ✅ Theme creator with all default value   
 ✅ Web Ui theme config editor (basic)   
-✅ Copy theme  
-✅ Rename theme  
+  - ✅ Adding new configuration  
+
+✅ Copy theme   
+✅ Rename theme   
 and more to come...  
 
 To Do / projects / Ideas 
