@@ -235,6 +235,7 @@ Every widget can have those basic options.
   - for `Text`: It will can be used to enable the custom `face` image, the custom `friend_face` image (WIP) or a random custom `aps` image (WIP).
   - for `LabaledValue`: It will be use to enable the custom label icon (for images or font awesome icons). The `label` will be used as reference for the custom icon source. (If an image is used, the label should contain the image name from the `/themes/theme_name/img/widgets/widget_name/`: `label = "image.png"`. If font awesome is used, the label should contain the character reference: `label = "f293"`)
 - `icon_color`: If it is enabled, the icon will be tinted with the `color`.
+- `invert`: It it is enabled, the icon colour will be inverted.
 - `alpha`: If it is enabled, the light to white will become transparent.  
 - `mask`: If it is enabled, the visible layer of the image will become a one colour mask.
 - `refine`: The factor used for zoom and mask cut.
@@ -329,6 +330,7 @@ width = 1
           - Each state pair (A and B) follows the same principle as the 1A and 1B images.
 - `icon_color`: If it is enabled, the icon will be tinted with the `color`.
 - `alpha`: If it is enabled, the light to white will become transparent.  
+- `invert`: It it is enabled, the icon colour will be inverted.
 - `mask`: If it is enabled, the visible layer of the image will become a one colour mask.
 - `refine`: The factor used for zoom and mask cut.
 - `zoom`: The factor used to resize the icon image.
