@@ -2,6 +2,7 @@
 ----
 - Auto-Configuration: Fancygotchi primarily auto-configures itself, adding default settings to /etc/pwnagotchi/config.toml. You can customize the rotation and theme settings here:
 ```
+main.plugins.Fancygotchi.enabled = false # or true is you want to enable directly on the next start
 main.plugins.Fancygotchi.rotation = 0
 main.plugins.Fancygotchi.theme = "" # The empty bracket will load the default theme
 ```
