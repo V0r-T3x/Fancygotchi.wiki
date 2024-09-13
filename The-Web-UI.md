@@ -39,6 +39,8 @@ zip file
     │   │   ├── [background images files]
     │   │   ├── [animated background gif images files]
     │   │   └── [foreground images files]
+    │   ├── boot folder
+    │   │   └── [boot animation images file]
     │   ├── face folder 
     │   │   └── [face images files]
     │   ├── friend_face folder 
