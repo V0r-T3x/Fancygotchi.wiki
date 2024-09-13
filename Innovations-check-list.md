@@ -48,6 +48,7 @@
 
 ✅ Copy theme   
 ✅ Rename theme   
+✅ Boot Animation feature
 and more to come...  
 
 To Do / projects / Ideas 
