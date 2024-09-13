@@ -19,6 +19,8 @@ theme folder name (e.g.: cyber)
 │   │   ├── [background images files]
 │   │   ├── [animated background gif images files]
 │   │   └── [foreground images files]
+│   ├── boot folder
+│   │   └── [boot animation images file]
 │   ├── face folder 
 │   │   └── [face images files]
 │   ├── friend_face folder 
@@ -51,6 +53,8 @@ theme folder name (e.g.: cyber)
   - Bg folder:
     - Contains background and foreground images files for all the resolutions.
     - Includes animated background gif images
+  - Boot folder:
+    - Contains the images files for the boot animation. The frames images type can be jpg, jpeg, bmp or png. The frames need to be numbered (e.g.: frame001, frame002, etc) or a single animated gif can be use instead of a set of frames.
   - Face folder:  
     - Stores face images files used for the main Pwnagotchi face.  
   - Friend_face folder:  
