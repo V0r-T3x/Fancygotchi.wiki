@@ -49,6 +49,10 @@
 ✅ Copy theme   
 ✅ Rename theme   
 ✅ Boot Animation feature
+✅ Second screen display  
+✅ Fancytools integration  
+  - ✅ diagnostic commands  
+  - ✅ toggle plugins (can be linked with the gpio button)  
 and more to come...  
 
 To Do / projects / Ideas 
