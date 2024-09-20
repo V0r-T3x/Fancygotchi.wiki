@@ -89,7 +89,7 @@ This start with `[theme.options]`.
 - `bg_image`: Background image name.  
 - `bg_anim_image`: Animated background gif name.  
 - `boot_animation`: This is to enable or disable the boot animation. The boot animation colour mode is defined by the `color_mode = ['P','P']` option and its orientation is defined by the Fancygotchi rotation in the `/etc/pwnagotchi/config.toml` (`main.plugins.Fancygotchi.rotation = 0`)
-  - `boot_min_loops`: This is to adjust how many time the animation will be repeated.
+  - `boot_max_loops`: This is to adjust how many time the animation will be repeated.
   - `boot_total_duration`: This is to adjust how long the animation should take.
 - `font_sizes`: Font sizes in this order: `[Bold, BoldSmall, Medium, Huge, BoldBig, Small]`  
 
