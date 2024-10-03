@@ -52,7 +52,8 @@
 ✅ Second screen display  
 ✅ Fancytools integration  
   - ✅ diagnostic commands  
-  - ✅ toggle plugins (can be linked with the gpio button)  
+  -  toggle plugins (can be linked with the gpio button)  
+✅ Custom sub menu sugg.  
 and more to come...  
 
 To Do / projects / Ideas 
@@ -61,7 +62,5 @@ To Do / projects / Ideas
 ✔️ finishing stealth mode    
 ✔️ APs image randomizer   
 ✔️ Linking a voice file to change the text depending of the theme.  
-✔️ Custom sub menu sugg.  
 ✔️ Components switcher sugg   
 ✔️ Theme downloader from github  
-✔️ Adding a "second screen" layer under the foreground image to use by plugin to prompt new infos by creating a new image sugg.  
