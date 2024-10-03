@@ -48,7 +48,7 @@
 
 ✅ Copy theme   
 ✅ Rename theme   
-✅ Boot Animation feature
+✅ Boot Animation feature  
 ✅ Second screen display  
 ✅ Fancytools integration  
   - ✅ diagnostic commands  
