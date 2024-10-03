@@ -52,7 +52,8 @@
 ✅ Second screen display  
 ✅ Fancytools integration  
   - ✅ diagnostic commands  
-  - ✅ toggle plugins (can be linked with the gpio button)  
+  - ✅ toggle plugins (can be linked with the gpio button)   
+
 ✅ Custom sub menu sugg.  
   - ✅ refresh fresh installed plugins  
   - ✅ theme selector  
