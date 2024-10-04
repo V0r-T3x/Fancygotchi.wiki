@@ -17,6 +17,7 @@
 ✅ adding a list of color to make components flashing  
 ✅ adding a label_line_spacing to adjust it vertical position  
 ✅ (face map)all images faces are loaded into the faces GLOBAL, instead of loading each time from the from the SD card  
+✅ bg, animated bg and fg image_mode (normal, stretch, tile, fill, fit, center)  
 ✅ Zoom feature to make icons or images bigger or smaller  
 ✅ Mask creation for image before conversion into 1bit  
 ✅ Alpha option to make widget images white background to transparent  
