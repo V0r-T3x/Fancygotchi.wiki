@@ -62,12 +62,12 @@
   - ✅ run bash script  
   - ✅ run python script  
   - ✅ stealth mode (every widget under z-axis 100 can be hidden)  
+✅ Screen savers
 and more to come...  
 
 To Do / projects / Ideas 
 -------
-✔️ Theme web editor  
-✔️ Screen Saver   
+✔️ Theme web editor   
 ✔️ APs image randomizer   
 ✔️ Linking a voice file to change the text depending of the theme.  
 ✔️ Components switcher sugg   
