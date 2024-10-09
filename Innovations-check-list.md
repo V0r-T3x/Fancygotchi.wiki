@@ -62,7 +62,8 @@
   - ✅ run bash script  
   - ✅ run python script  
   - ✅ stealth mode (every widget under z-axis 100 can be hidden)  
-✅ Screen savers
+✅ Screen savers   
+✅ Second screen Terminal   
 and more to come...  
 
 To Do / projects / Ideas 
