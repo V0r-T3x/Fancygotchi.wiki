@@ -2,4 +2,6 @@
 - # [First steps](https://github.com/V0r-T3x/fancygotchi/wiki/First-steps)  
 - # [The Web UI](https://github.com/V0r-T3x/fancygotchi/wiki/The-Web-UI)
 - # [Theme options](https://github.com/V0r-T3x/fancygotchi/wiki/Theme-options)    
+- # [Menu options](https://github.com/V0r-T3x/Fancygotchi/wiki/Menu-options)    
+- # [Second screen](https://github.com/V0r-T3x/Fancygotchi/wiki/Second-screen)    
 - # [Advanced documentation](https://github.com/V0r-T3x/Fancygotchi/wiki/Advanced-documentation)    
