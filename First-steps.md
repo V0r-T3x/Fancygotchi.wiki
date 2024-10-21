@@ -5,6 +5,7 @@
 main.plugins.Fancygotchi.enabled = false # or true is you want to enable directly on the next start
 main.plugins.Fancygotchi.rotation = 0
 main.plugins.Fancygotchi.theme = "" # The empty bracket will load the default theme
+main.plugins.Fancygotchi.fancyserver = False # Fancyserver is used for FancyMenu and for additional control. It is disabled by default.
 ```
 Memory Mounts: Ensure that certain memory mounts are disabled to prevent conflicts, especially with zram, which may lead to errors. Adjust the settings as follows:
 ```
