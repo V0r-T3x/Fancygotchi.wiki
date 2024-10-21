@@ -212,8 +212,8 @@ This configuration system allows for highly customizable menus in your Fancygotc
 
 ## System menu
 - The system menu contain five action buttons:
-  - `Restart Auto`: Restarts the Fancygotchi software in automatic mode.
-  -  `Restart Manu`: Restarts the Fancygotchi software in manual mode.
+  - `Restart Auto`: Restarts the Pwnagotchi in automatic mode.
+  -  `Restart Manu`: Restarts the Pwnagotchi in manual mode.
   - `Reboot Auto`: Reboots the entire device and starts in automatic mode.
   - `Reboot Manu`: Reboots the entire device and starts in manual mode.
   - `Shutdown`: Safely powers off the Fancygotchi device.
