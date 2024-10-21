@@ -1,12 +1,4 @@
 # Menu options
-----
-
-(FancyServer & FancyMenu & FancyTools)  
-
-The Menu is managed by three system.  
-FancyTools is adding a new set of commands to the terminal console.  
-FancyServer is relaying the commands from the terminal to Fancygotchi.  
-FancyMenu is the menu system for the pwnagotchi hardware display.  
 
 # FancyServer
 
@@ -185,44 +177,50 @@ The FancyMenu system automatically populates menus for plugins and themes:
 This configuration system allows for highly customizable menus in your Fancygotchi interface. Adjust the options to fit your specific needs and design preferences.
 
 ## Main menu
-- The main menu have three submenu, the plugins, Fancygotchi and System.
+- The main menu contain three submenus, the plugins, Fancygotchi and System. This is the root menu that users see when they first open the FancyMenu.
 <p align="center"><img alt="webUI" src="https://github.com/user-attachments/assets/b7884459-31d5-41db-8bd2-c92572ff4f94" width="400px"></p>
 
 ## Plugins menu
-- The plugins menu have two submenu.
-  - The theme refresh is to load the new installed plugins.
-  - The theme toggle submenu.
+- The plugins menu contain an action button and a submenu.
+  - `Refresh plugins`: It is to load the new installed plugins.
+  - `Plugins toggle`: The plugins toggle submenu.
 <p align="center"><img alt="webUI" src="https://github.com/user-attachments/assets/d21391e2-4667-440a-82bb-8b81b45f1e7f" width="400px"></p>
 
 ## Plugins toggle menu
-- The plugins toggle contain the list of every installed plugins.
+- The plugins toggle contain the list of every installed plugins, sorted alphabetically.
 <p align="center"><img alt="webUI" src="https://github.com/user-attachments/assets/3d0a5a13-0872-4d53-bce4-ed7fcf487af4" width="400px"></p>
 
 ## Submenu plugins toggle menu
-- The plugins toggle submenu have two button, to enable and disable the selected plugin.
+- Each plugin entry leads to a submenu with two options: a. "Enable plugin": Activates the selected plugin. b. "Disable plugin": Deactivates the selected plugin.
 <p align="center"><img alt="webUI" src="https://github.com/user-attachments/assets/3b5acc95-37e9-41b5-b788-c35bb1aa7358" width="400px"></p>
 
 ## Fancygotchi menu
-- Fancygotchi submenu contain 
+- Fancygotchi submenu contain two submenus and two action buttons.
+  - `Theme Selector`: This submenu allows users to choose and apply different visual themes to customize the appearance of their Fancygotchi interface.
+  - `Second Screen`: This submenu leads to the display option for extended functionality.
+  - `Theme Refresh`: This option provides users with the ability to reload or update the current theme, which is useful for applying changes or troubleshooting theme-related issues.
+  - `Stealth Mode`: This is an interesting feature that probably allows users to activate a low-profile or discreet mode of operation for their Fancygotchi device. Every widget sets with a z-axis under 100 will disappear when the `Stealth mode` is enabled.
 <p align="center"><img alt="webUI" src="https://github.com/user-attachments/assets/9dd1ff50-ade8-4ba7-9099-6f9cf4aab65f" width="400px"></p>
 
 ## Theme selector
+- Lists all available themes for Fancygotchi, sorted alphabetically.
 <p align="center"><img alt="webUI" src="https://github.com/user-attachments/assets/5d983887-c391-4865-a70e-255b70652624" width="400px"></p>
 
 ## Submenu theme selector
+- Each theme has its own submenu with four rotation options: a. "[Theme Name] 0": Applies the theme with 0-degree rotation. b. "[Theme Name] 90": Applies the theme with 90-degree rotation. c. "[Theme Name] 180": Applies the theme with 180-degree rotation. d. "[Theme Name] 270": Applies the theme with 270-degree rotation.
 <p align="center"><img alt="webUI" src="https://github.com/user-attachments/assets/a0de9b54-2d28-4a58-bd2f-906292b786ee" width="400px"></p>
 
 ## System menu
+- The system menu contain five action buttons:
+  - `Restart Auto`: Restarts the Fancygotchi software in automatic mode.
+  -  `Restart Manu`: Restarts the Fancygotchi software in manual mode.
+  - `Reboot Auto`: Reboots the entire device and starts in automatic mode.
+  - `Reboot Manu`: Reboots the entire device and starts in manual mode.
+  - `Shutdown`: Safely powers off the Fancygotchi device.
 <p align="center"><img alt="webUI" src="https://github.com/user-attachments/assets/300b11d2-f90a-4dc6-8f62-6603990967f3" width="400px"></p>
 
 ## Custom menu...
+- The system allows for the creation of custom menus through the custom_menus parameter.
+- These menus can be configured with custom titles, buttons, actions, and commands.
+- Custom menus are integrated into the main menu structure and can have their own submenus.
 <p align="center"><img alt="webUI" src="https://github.com/user-attachments/assets/6e9ce327-830a-42eb-8d7e-f1e8122912c2" width="400px"></p>
-
-
-
-
-
-
-
-
-<p align="center"><img alt="webUI" src="" width="400px"></p>
