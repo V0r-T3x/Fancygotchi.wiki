@@ -132,7 +132,70 @@ The `menu_theme` dictionary can include the following options:
 
 ## Custom Menus
 
-Custom menus can be defined in the `custom_menus` dictionary. Each menu is a dictionary with the following structure:
+### Menu options
+
+- In the FancyMenu system, each menu can have specific options defined, including 'title' and 'back'. These are used to customize the appearance and navigation of the menu:
+
+  - `title`: The 'title' option allows you to set a custom display name for the menu. This is what users will see at the top of the menu when it's opened. If not specified, the menu key (name) will be used as the title by default.
+  - `back`: The 'back' option determines which menu the user will return to when they navigate back from the current menu. By default, this is set to "Main menu". However, you can specify a different parent menu name to create more complex menu hierarchies.
+
+The following commands can be used in custom menus for Fancygotchi. Each command is associated with a specific action that can be triggered through the menu system.
+
+### Menu Navigation
+
+- `submenu`: Navigate to a submenu
+- `menu_toggle`: Toggle the menu on/off
+
+### Plugin Management
+
+- `plugin`: Enable or disable a specific plugin
+  - Parameters:
+    - `plugin`: Name of the plugin
+    - `enable`: Boolean value (true to enable, false to disable)
+- `refresh_plugins`: Refresh the list of installed plugins
+
+### System Operations
+
+- `shutdown`: Safely shut down the Fancygotchi device
+- `restart`: Restart the Pwnagotchi software
+  - Parameter: `mode` (either "auto" or "manu")
+- `reboot`: Reboot the entire Fancygotchi device
+  - Parameter: `mode` (either "auto" or "manu")
+
+### Theme Management
+
+- `theme_select`: Select and apply a specific theme
+  - Parameters:
+    - `name`: Name of the theme
+    - `rotation`: Rotation angle (0, 90, 180, or 270)
+- `theme_refresh`: Refresh the current theme
+
+### Display Modes
+
+- `stealth_mode`: Toggle stealth mode on/off
+- `switch_screen_mode`: Switch to the next screen mode
+- `switch_screen_mode_reverse`: Switch to the previous screen mode
+- `enable_second_screen`: Enable the second screen display
+- `disable_second_screen`: Disable the second screen display
+
+### Screen Saver
+
+- `next_screen_saver`: Switch to the next screen saver mode
+- `previous_screen_saver`: Switch to the previous screen saver mode
+
+### Script Execution
+
+- `run_bash`: Execute a bash script
+  - Parameter: `file` (path to the script file)
+- `run_python`: Load and execute a Python module
+  - Parameter: `file` (path to the Python file)
+
+- Custom menus can be defined in the `custom_menus` dictionary. Each menu is a dictionary with the following structure:
+  - `options`: Defines menu-specific options
+  - `btn1`, `btn2`, etc.: Define buttons in the menu
+  - `action`: Specifies the type of action (e.g., "submenu", "plugin", "theme_select")
+  - `parameters`: The command to execute when the button is selected
+
 ```
 # Custom menu structure example:
 [theme.menu.menu1.options]
@@ -155,11 +218,6 @@ title = "Run file_writer.py"
 action = "run_python"
 file = "file_writer.py"
 ```
-
-- `options`: Defines menu-specific options
-- `btn1`, `btn2`, etc.: Define buttons in the menu
-- `action`: Specifies the type of action (e.g., "submenu", "plugin", "theme_select")
-- `command`: The command to execute when the button is selected
 
 ## Built-in Menus
 
