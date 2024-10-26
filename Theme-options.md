@@ -89,7 +89,7 @@ This start with `[theme.options]`.
 
 - `second_screen_webui`: Enable/disable second screen on the web UI. Default is False.
 
-- `bg_fg_select`: Controls background/foreground selection mode. Set to 'manu' for manual selection.
+- `bg_fg_select`: Controls background/foreground selection mode. Set to `manu` for manual selection. In manual mode, the image name should be specified. If the `auto` mode, the program will check for a `fg.png` or `bg.png` image in the theme image folder.
 
 - `bg_mode`: Controls how background images are displayed. Available modes:
   - normal: Display at original size
