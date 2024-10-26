@@ -1,5 +1,3 @@
-# Menu options
-
 # FancyServer
 
 **FancyServer** is a core component of the FancyGotchi ecosystem, designed to link **FancyTools** with the rest of the system, including the **FancyMenu** and **FancyDisplay** components. It acts as a server that listens for commands and processes actions such as managing plugins, controlling the menu, and handling system commands like shutdown or reboot.
