@@ -123,12 +123,12 @@ The `menu_theme` dictionary can include the following options:
 - `button_spacing`: Space between buttons (default: 5)
 - `buttons_position`: [x, y] coordinates for button area placement
 - `button_font_size`: Font size for button text (default: 'Medium')
-- `button_bg_color`: Background color of normal buttons
-- `button_text_color`: Text color of normal buttons (default: 'black')
-- `button_bg_image`: Path to background image for normal buttons
-- `highlight_color`: Background color of selected button (default: 'black')
-- `highlight_text_color`: Text color of selected button (default: 'white')
-- `highlight_button_bg_image`: Path to background image for selected button
+- `button_bg_color`: Background colour of normal buttons
+- `button_text_color`: Text colour of normal buttons (default: 'black')
+- `button_bg_image`: Name of the background image for normal buttons
+- `highlight_color`: Background colour of selected button (default: 'black')
+- `highlight_text_color`: Text colour of selected button (default: 'white')
+- `highlight_button_bg_image`: Name of the background image for selected button
 
 ## Custom Menus
 
