@@ -1,7 +1,7 @@
 # Fancygotchi web UI
 ----
 ### The theme manager is divided into different key parts.
-<p align="center"><img alt="webUI" src="https://github.com/user-attachments/assets/e5f9bb0c-6f1e-4f34-91b8-84e6205c20e9" width="600px"></p>
+<p align="center"><img alt="webUI" src="https://github.com/user-attachments/assets/f0ef402a-807c-4ae0-9362-bd89e464aadc" width="600px"></p>
 
 ## Menu system (1.)  
 - The menu system commands are available in the plugin page.  
@@ -14,7 +14,8 @@
 - The second screen menu can switch between the two different display.  
 
 ## Pwnagotchi live view (3.)
-- The pwnagotchi live view offer an easy way to see the UI changes.  
+- The central part is the pwnagotchi live view that is offering an easy way to see the UI changes.  
+- The second part is second screen view. If the `theme.options.second_screen_webui` is enabled, and the second screen is active, the second screen will be prompted on the web UI.
 
 ## Submenu (4.)  
 Fancygotchi web user interface is divided into different pages accessible with the submenu.  
