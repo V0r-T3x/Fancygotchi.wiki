@@ -7,6 +7,7 @@ This document provides detailed instructions on how to structure and configure t
 The theme folder must adhere to the following structure:
 
 ```
+
 theme folder name (e.g.: cyber)
 ├── config folder
 │   ├── [config-h.toml] or [config.toml]
@@ -25,6 +26,8 @@ theme folder name (e.g.: cyber)
 │   │   └── [face images files]
 │   ├── friend_face folder 
 │   │   └── [friend face images files]
+│   ├── menu folder 
+│   │   └── [menu images files]
 │   ├── widgets folder 
 │   │   └── widget folder (e.g.: bluetooth)   
 │   │       └── [widget images files]
@@ -32,6 +35,8 @@ theme folder name (e.g.: cyber)
 │       └── [favicon.png]
 ├── fonts folder
 │   └── [fonts files]
+├── script folder
+│   └── [scripts files .py or .sh]
 ├── [style.css]
 └── [info.json]
 ```
@@ -77,15 +82,37 @@ theme folder name (e.g.: cyber)
 
 # General options
 ----
-This start with `[theme.options]`.   
-- `stealth_mode = false` (WIP): If the stealth mode is enabled, this will hide every widget with a z-axis under 100.  
+This start with `[theme.options]`.    
+- `screen_mode`: Sets the default screen mode. Currently supports 'screen_saver' and 'terminal' mode. The 'auxiliary' mode is not available yet.
+- `screen_saver`: Defines what to display in screen saver mode. Default is 'show_logo' which displays the Fancygotchi logo.
+- `second_screen_fps`: Controls the refresh rate (frames per second) for the secondary screen. Default is 1 FPS.
+
+- `second_screen_webui`: Enable/disable second screen on the web UI. Default is False.
+
+- `bg_fg_select`: Controls background/foreground selection mode. Set to 'manu' for manual selection.
+
+- `bg_mode`: Controls how background images are displayed. Available modes:
+  - normal: Display at original size
+  - stretch: Stretch to fill screen
+  - fit: Scale to fit while maintaining aspect ratio
+  - fill: Fill screen, may crop image
+  - center: Center image on screen
+  - tile: Repeat image in a tiled pattern
+
+- `fg_mode`: Controls how foreground elements are displayed. Uses same modes as bg_mode:
+  - normal: Display at original size
+  - stretch: Stretch to fill screen
+  - fit: Scale to fit while maintaining aspect ratio
+  - fill: Fill screen, may crop image
+  - center: Center image on screen
+  - tile: Repeat image in a tiled pattern
 - `fg_image` (WIP): Foreground image name.   
 - `bg_color`: Background colour. The colour can be a name colour, hexadecimal or RGBA colour tuple. 
-  - colour name (e.g.: 'lime')
-  - hexadecimal colour (e.g.: '#FFFFFF')
-  - RGBA tupple (e.g: [0,0,0,0])
-    - [0,0,0,0] = fully transparent
-    - [0,0,0,255] = full opacity
+  - colour name (e.g.: `'lime'`)
+  - hexadecimal colour (e.g.: `'#FFFFFF'`)
+  - RGBA tupple (e.g: `[0,0,0,0]`)
+    - `[0,0,0,0]` = fully transparent
+    - `[0,0,0,255]` = full opacity
 - `bg_image`: Background image name.  
 - `bg_anim_image`: Animated background gif name.  
 - `boot_animation`: This is to enable or disable the boot animation. The boot animation colour mode is defined by the `color_mode = ['P','P']` option and its orientation is defined by the Fancygotchi rotation in the `/etc/pwnagotchi/config.toml` (`main.plugins.Fancygotchi.rotation = 0`)
@@ -126,7 +153,16 @@ This start with `[theme.options]`.
 > Default theme option configuration
 ```
 [theme.options]
-stealth_mode = false
+boot_animation = false
+boot_max_loops = 1
+boot_total_duration = 1
+screen_mode = "screen_saver"
+screen_saver = "show_logo"
+second_screen_fps = 1
+second_screen_webui = false
+bg_fg_select = "manu"
+bg_mode = "normal"
+fg_mode = "normal"
 fg_image = ''
 bg_color = 'black'
 bg_image = ''
