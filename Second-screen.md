@@ -1,5 +1,3 @@
-# Second screen (FancyDisplay)
-
 FancyDisplay is the display manager to prompt a new UI on the hardware display.
 There is three modes for the second screen system.
 ## The Screen saver mode.
