@@ -69,6 +69,7 @@ and more to come...
 
 To Do / projects / Ideas 
 -------
+✔️ Animated gif for labeled widget
 ✔️ Theme web editor   
 ✔️ APs image randomizer   
 ✔️ Linking a voice file to change the text depending of the theme.  
