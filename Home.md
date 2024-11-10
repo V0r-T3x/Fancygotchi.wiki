@@ -22,3 +22,9 @@ The wiki is divided into diverse sections to simplify the consultation.
 - [The Web UI](https://github.com/V0r-T3x/fancygotchi/wiki/The-Web-UI)
 - [Theme options](https://github.com/V0r-T3x/fancygotchi/wiki/Theme-options)    
 - [Advanced documentation](https://github.com/V0r-T3x/Fancygotchi/wiki/Advanced-documentation)
+
+> ** Missing documentation for **
+> image crop option
+> new webUI design
+> additional installation for the terminal on rpi4
+> 
