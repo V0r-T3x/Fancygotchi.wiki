@@ -27,4 +27,4 @@ The wiki is divided into diverse sections to simplify the consultation.
 > image crop option    
 > new webUI design   
 > additional installation for the terminal on rpi4  
-> 
+> github fancygotchi theme downloader
