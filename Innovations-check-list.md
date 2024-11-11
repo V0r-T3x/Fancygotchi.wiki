@@ -65,6 +65,7 @@
 
 ✅ Screen savers   
 ✅ Second screen Terminal   
+✅ Theme downloader from github     
 and more to come...  
 
 To Do / projects / Ideas 
@@ -74,4 +75,3 @@ To Do / projects / Ideas
 ✔️ APs image randomizer   
 ✔️ Linking a voice file to change the text depending of the theme.  
 ✔️ Components switcher sugg   
-✔️ Theme downloader from github  
