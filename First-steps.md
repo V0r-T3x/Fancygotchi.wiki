@@ -43,7 +43,7 @@ curl -o /usr/local/share/pwnagotchi/custom-plugins/Fancygotchi.py -JL https://ra
 ```
 sudo cp /home/pi/Fancygotchi.py /usr/local/share/pwnagotchi/custom-plugins/Fancygotchi.py
 ```
-## Fix for the raspberry pi zero W:
+## Fix for the raspberry pi zero W and a great upgrade for any board version:
 ### Online
 - Download the last Fancygotchi version with the terminal. Ensure to specify the correct path for your python version:  
 ```
