@@ -26,13 +26,14 @@ ui.display.type = "displayhatmini" # Select your display type
 ```
 
 # Install steps
-## Online
+## The general installation:
+### Online
 - Download the last Fancygotchi version with the terminal. Ensure to specify the correct path for your custom plugins folder (the default one is generally `/usr/local/share/pwnagotchi/custom-plugins/`):  
 ```
 curl -o /usr/local/share/pwnagotchi/custom-plugins/Fancygotchi.py -JL https://raw.githubusercontent.com/V0r-T3x/Fancygotchi/main/Fancygotchi.py
 ```
 
-## Offline
+### Offline
 
 - Use an ftp or scp client to connect to the 10.0.0.2.
 
@@ -40,8 +41,31 @@ curl -o /usr/local/share/pwnagotchi/custom-plugins/Fancygotchi.py -JL https://ra
 
 - Transfer the file into the custom plugins folder:
 ```
-cp /home/pi/Fancygotchi.py /usr/local/share/pwnagotchi/custom-plugins/Fancygotchi.py
+sudo cp /home/pi/Fancygotchi.py /usr/local/share/pwnagotchi/custom-plugins/Fancygotchi.py
 ```
+## Fix for the raspberry pi zero W:
+### Online
+- Download the last Fancygotchi version with the terminal. Ensure to specify the correct path for your python version:  
+```
+sudo curl -o /usr/local/lib/python3.9/dist-packages/pwnagotchi/plugins/__init__.py -JL https://raw.githubusercontent.com/Sniffleupagus/pwnagotchi-snflpgs/refs/heads/snflpgs/pwnagotchi/plugins/__init__.py
+```
+- Verify if prctl is installed on your build:
+```
+apt update
+apt install python3-prctl
+```
+
+### Offline
+
+- Use an ftp or scp client to connect to the 10.0.0.2.
+
+- Save __init__.py into the `/home/pi`.
+
+- Transfer the file into the custom plugins folder. Ensure to specify the correct path for your python version:
+```
+sudo cp /home/pi/__init__.py /usr/local/lib/python3.9/dist-packages/pwnagotchi/plugins/__init__.py
+```
+
 
 ## Enabling
 
