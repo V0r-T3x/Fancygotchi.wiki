@@ -84,7 +84,7 @@ sudo service pwnagotchi restart
 ```
 main.custom_plugin_repos = [
  "..."
- "https://github.com/V0r-T3x/Fancygotchi/archive/master.zip",
+ "https://github.com/V0r-T3x/Fancygotchi/archive/main.zip",
 ]
 ```
 - Update and Install: Update the plugins list in the terminal, then install Fancygotchi:
