@@ -1,108 +1,16 @@
-# FancyServer
-
-**FancyServer** is a core component of the FancyGotchi ecosystem, designed to link **FancyTools** with the rest of the system, including the **FancyMenu** and **FancyDisplay** components. It acts as a server that listens for commands and processes actions such as managing plugins, controlling the menu, and handling system commands like shutdown or reboot.
-
-## How FancyServer Works
-
-The **FancyServer** runs as a singleton, ensuring only one instance is ever active. It leverages Python’s `asyncio` and `threading` libraries to run an asynchronous event loop in a background thread. This allows it to handle multiple commands concurrently without blocking other processes in the system.
-
-## How to enable it
-
-It can be enabled in the `/etc/pwnagotchi/config.toml` file with the option `main.plugins.Fancygotchi.fancyserver = True`, or by enabling it inside the webUI page with the theme selector.
-
-# FancyTools
-
-FancyTools is a command-line tool to manage FancyGotchi settings, plugins, themes, screens, and system commands.
-
-## Command Usage
-
-### General Options
-
-- `-d`, `--diagnostic [args]`  
-  **Usage**: `fancytools -d`  
-  **Description**: Generates a full anonymized system report. Additional arguments can be added for more detailed reports. Logs are stored in `/var/log/fancytools/`. The directory is created automatically if it doesn't exist.
-
-- `-p`, `--plugin <plugin>`  
-  **Usage**: `fancytools -p <plugin>`  
-  **Description**: Toggles the specified plugin. Use `--enable` to activate the plugin.
-
-- `-e`, `--enable`  
-  **Usage**: `fancytools -p <plugin> --enable`  
-  **Description**: Enables the specified plugin. By default, plugins are disabled.
-
-- `-r`, `--restart [mode]`  
-  **Usage**: `fancytools -r [auto|manu]`  
-  **Description**: Restarts the system in automatic or manual mode. Defaults to normal if not specified.
-
-- `-b`, `--reboot [mode]`  
-  **Usage**: `fancytools -b [auto|manu]`  
-  **Description**: Reboots the system. Defaults to normal if no mode is specified.
-
-- `-s`, `--shutdown`  
-  **Usage**: `fancytools -s`  
-  **Description**: Shuts down the system.
-
-### Menu Controls
-
-- `-m`, `--menu <toggle|up|down|left|right|select>`  
-  **Usage**: `fancytools -m toggle`  
-  **Description**: Controls the menu navigation using specified actions.
-
-### Plugin Management
-
-- `-pr`, `--refresh-plugins`  
-  **Usage**: `fancytools -pr`  
-  **Description**: Refreshes the list of installed plugins.
-
-### Theme Management
-
-- `-ts`, `--theme-select <name> <rotation>`  
-  **Usage**: `fancytools -ts <theme> <rotation>`  
-  **Description**: Selects a theme by name and sets screen rotation (0, 90, 180, or 270 degrees).
-
-- `-tr`, `--theme-refresh`  
-  **Usage**: `fancytools -tr`  
-  **Description**: Refreshes the currently active theme.
-
-### Screen Management
-
-- `-S`, `--stealth-mode`  
-  **Usage**: `fancytools -S`  
-  **Description**: Toggles stealth mode.
-
-- `-sw`, `--switch-screen-mode <next|previous>`  
-  **Usage**: `fancytools -sw next`  
-  **Description**: Switches between different screen modes.
-
-- `-s2`, `--second-screen <enable|disable>`  
-  **Usage**: `fancytools -s2 enable`  
-  **Description**: Enables or disables the second screen.
-
-- `-sc`, `--screen-saver <next|previous>`  
-  **Usage**: `fancytools -sc next`  
-  **Description**: Switches between different screen savers.
-
-### Script Execution
-
-- `-rb`, `--run-bash <script-path>`  
-  **Usage**: `fancytools -rb /path/to/script.sh`  
-  **Description**: Runs the specified bash script.
-
-- `-rp`, `--run-python <file>`  
-  **Usage**: `fancytools -rp /path/to/script.py`  
-  **Description**: Runs the specified Python script.
-
 # FancyMenu
 
-## Menu Theme Options
+This document provides a comprehensive guide to configuring and using the menu system in Fancygotchi, including theme options, custom menus, and the `fancytools` command-line utility.
 
-The `menu_theme` dictionary can include the following options:
+## Menu Theming
+
+The appearance of the menu can be fully customized through the `[theme.menu.options]` section in your theme's configuration file.
 
 - `width`: Width of the menu (default: 100)
 - `height`: Height of the menu (default: '100%')
 - `position`: [x, y] coordinates for menu placement
 - `bg_color`: Background color of the menu (default: transparent)
-- `bg_image`: Path to background image file
+- `bg_image`: Name of the background image file located in your theme's `img/menu/` folder.
 - `bg_mode`: Mode for rendering background image (default: 'normal')
 - `border_color`: Color of the menu border (default: 'black')
 - `timeout`: Time in seconds before menu auto-closes (0 for no timeout)
@@ -121,12 +29,12 @@ The `menu_theme` dictionary can include the following options:
 - `button_spacing`: Space between buttons (default: 5)
 - `buttons_position`: [x, y] coordinates for button area placement
 - `button_font_size`: Font size for button text (default: 'Medium')
-- `button_bg_color`: Background colour of normal buttons
-- `button_text_color`: Text colour of normal buttons (default: 'black')
-- `button_bg_image`: Name of the background image for normal buttons
-- `highlight_color`: Background colour of selected button (default: 'black')
-- `highlight_text_color`: Text colour of selected button (default: 'white')
-- `highlight_button_bg_image`: Name of the background image for selected button
+- `button_bg_color`: Background color of normal buttons.
+- `button_text_color`: Text color of normal buttons (default: 'black').
+- `button_bg_image`: Name of the background image for normal buttons, located in `img/menu/`.
+- `highlight_color`: Background color of the selected button (default: 'black').
+- `highlight_text_color`: Text color of the selected button (default: 'white').
+- `highlight_button_bg_image`: Name of the background image for the selected button, located in `img/menu/`.
 
 ## Custom Menus
 
@@ -139,9 +47,11 @@ The `menu_theme` dictionary can include the following options:
 
 The following commands can be used in custom menus for Fancygotchi. Each command is associated with a specific action that can be triggered through the menu system.
 
-### Menu Navigation
+### Navigation Actions
 
-- `submenu`: Navigate to a submenu
+- `Home`: Go to the main menu.
+- `Back`: Go to the parent menu.
+- `submenu`: Navigate to a named submenu.
 - `menu_toggle`: Toggle the menu on/off
 
 ### Plugin Management
@@ -188,11 +98,9 @@ The following commands can be used in custom menus for Fancygotchi. Each command
 - `run_python`: Load and execute a Python module
   - Parameter: `file` (path to the Python file)
 
-- Custom menus can be defined in the `custom_menus` dictionary. Each menu is a dictionary with the following structure:
-  - `options`: Defines menu-specific options
-  - `btn1`, `btn2`, etc.: Define buttons in the menu
-  - `action`: Specifies the type of action (e.g., "submenu", "plugin", "theme_select")
-  - `parameters`: The command to execute when the button is selected
+Custom menus are defined in your theme's configuration file under the `[theme.menu]` section. Each menu is a sub-table (e.g., `[theme.menu.my_menu]`) and can contain multiple buttons (`btn1`, `btn2`, etc.).
+
+Each button has a `title` and an `action`, along with any parameters required for that action.
 
 ```
 # Custom menu structure example:
@@ -229,6 +137,10 @@ The FancyMenu system automatically populates menus for plugins and themes:
 - Use 'up' and 'down' to navigate menu items
 - Use 'left' to go back to the parent menu
 - Use 'right' to enter a submenu
+
+Each menu, except the main menu, automatically includes "Back" and "Home" options for easy navigation. "Back" returns to the previous menu, while "Home" returns directly to the main menu.
+
+---
 
 This configuration system allows for highly customizable menus in your Fancygotchi interface. Adjust the options to fit your specific needs and design preferences.
 
@@ -280,3 +192,85 @@ This configuration system allows for highly customizable menus in your Fancygotc
 - These menus can be configured with custom titles, buttons, actions, and commands.
 - Custom menus are integrated into the main menu structure and can have their own submenus.
 <p align="center"><img alt="webUI" src="https://github.com/user-attachments/assets/6e9ce327-830a-42eb-8d7e-f1e8122912c2" width="400px"></p>
+
+# FancyTools
+
+FancyTools is a command-line tool to manage FancyGotchi settings, plugins, themes, screens, and system commands.
+
+## Command Usage
+
+### General Options
+
+- `-d`, `--diagnostic [args]`  
+  **Usage**: `fancytools -d`  
+  **Description**: Generates a full anonymized system report. Additional arguments can be added for more detailed reports. Logs are stored in `/var/log/fancytools/`. The directory is created automatically if it doesn't exist.
+
+- `-p`, `--plugin <plugin>`  
+  **Usage**: `fancytools -p <plugin>`  
+  **Description**: Toggles the specified plugin. Use `--enable` to activate the plugin.
+
+- `-e`, `--enable`  
+  **Usage**: `fancytools -p <plugin> --enable`  
+  **Description**: Enables the specified plugin. By default, plugins are disabled.
+
+- `-r`, `--restart [mode]`  
+  **Usage**: `fancytools -r [auto|manu]`  
+  **Description**: Restarts the system in automatic or manual mode. Defaults to normal if not specified.
+
+- `-b`, `--reboot [mode]`  
+  **Usage**: `fancytools -b [auto|manu]`  
+  **Description**: Reboots the system. Defaults to normal if no mode is specified.
+
+- `-s`, `--shutdown`  
+  **Usage**: `fancytools -s`  
+  **Description**: Shuts down the system.
+
+### Menu Controls
+
+- `-B`, `--button <start|up|down|left|right|select>`  
+  **Usage**: `fancytools -B start`  
+  **Description**: Controls the menu navigation. `start` toggles the menu.
+
+### Plugin Management
+
+- `-pr`, `--refresh-plugins`  
+  **Usage**: `fancytools -pr`  
+  **Description**: Refreshes the list of installed plugins.
+
+### Theme Management
+
+- `-ts`, `--theme-select <name> <rotation>`  
+  **Usage**: `fancytools -ts <theme> <rotation>`  
+  **Description**: Selects a theme by name and sets screen rotation (0, 90, 180, or 270 degrees).
+
+- `-tr`, `--theme-refresh`  
+  **Usage**: `fancytools -tr`  
+  **Description**: Refreshes the currently active theme.
+
+### Screen Management
+
+- `-S`, `--stealth-mode`  
+  **Usage**: `fancytools -S`  
+  **Description**: Toggles stealth mode.
+
+- `-sw`, `--switch-screen-mode <next|previous>`  
+  **Usage**: `fancytools -sw next`  
+  **Description**: Switches between different screen modes.
+
+- `-s2`, `--second-screen`  
+  **Usage**: `fancytools -s2`  
+  **Description**: Toggles the second screen display.
+
+- `-sc`, `--screen-saver <next|previous>`  
+  **Usage**: `fancytools -sc next`  
+  **Description**: Switches between different screen savers.
+
+### Script Execution
+
+- `-rb`, `--run-bash <script-path>`  
+  **Usage**: `fancytools -rb /path/to/script.sh`  
+  **Description**: Runs the specified bash script.
+
+- `-rp`, `--run-python <file>`  
+  **Usage**: `fancytools -rp /path/to/script.py`  
+  **Description**: Runs the specified Python script.
