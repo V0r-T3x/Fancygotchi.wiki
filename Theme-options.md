@@ -37,7 +37,7 @@ theme folder name (e.g.: cyber)
 │   └── [fonts files]
 ├── script folder
 │   └── [scripts files .py or .sh]
-├── voice
+├── voice folder
 │   └── LC_MESSAGES folder
 │       └── [voice.po]
 ├── [style.css]
