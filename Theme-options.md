@@ -37,6 +37,9 @@ theme folder name (e.g.: cyber)
 │   └── [fonts files]
 ├── script folder
 │   └── [scripts files .py or .sh]
+├── voice
+│   └── LC_MESSAGES folder
+│       └── [voice.po]
 ├── [style.css]
 └── [info.json]
 ```
@@ -68,6 +71,8 @@ theme folder name (e.g.: cyber)
     - Includes subfolders for each widget.
     - Each widget subfolder contains specific image files for that widget.
 - Fonts folder: It contain the custom fonts files for the theme.
+- Voice folder: This folder contains the localization files for custom voice lines.
+  - `voice.po`: A Portable Object file containing the original and translated strings for the Pwnagotchi's voice. Fancygotchi will automatically compile this to a `.mo` file. (If you want to change the dialogues, you will need to delete the .mo file and recompile)
 - style.css: This css file is use to change the web UI style.
 - info.json: This json file is use for the theme description. It can contain credit or any useful information about the theme configuration. Here an example of the info file:
 ```
@@ -83,11 +88,11 @@ theme folder name (e.g.: cyber)
 # General options
 ----
 This start with `[theme.options]`.    
-- `screen_mode`: Sets the default screen mode. Currently supports 'screen_saver' and 'terminal' mode. The 'auxiliary' mode is not available yet.
-- `screen_saver`: Defines what to display in screen saver mode. Default is 'show_logo' which displays the Fancygotchi logo.
+- `screen_mode`: Sets the default screen mode. Supports 'screen_saver', 'auxiliary', and 'terminal' modes.
+- `screen_saver`: Defines what to display in screen saver mode. Options are 'show_logo', 'moving_shapes', 'random_colors', 'hyper_drive', and 'show_animation'. Default is 'show_logo'.
 - `second_screen_fps`: Controls the refresh rate (frames per second) for the secondary screen. Default is 1 FPS.
 
-- `second_screen_webui`: Enable/disable second screen on the web UI. Default is False.
+- `second_screen_webui`: Enable/disable second screen on the web UI. Default is `true`.
 
 - `bg_fg_select`: Controls background/foreground selection mode. Set to `manu` for manual selection. In manual mode, the image name should be specified. If the `auto` mode, the program will check for a `fg.png` or `bg.png` image in the theme image folder.
 
@@ -106,7 +111,7 @@ This start with `[theme.options]`.
   - fill: Fill screen, may crop image
   - center: Center image on screen
   - tile: Repeat image in a tiled pattern
-- `fg_image` (WIP): Foreground image name.   
+- `fg_image`: Foreground image name.   
 - `bg_color`: Background colour. The colour can be a name colour, hexadecimal or RGBA colour tuple. 
   - colour name (e.g.: `'lime'`)
   - hexadecimal colour (e.g.: `'#FFFFFF'`)
@@ -129,6 +134,7 @@ This start with `[theme.options]`.
 - `status_font`: The status font.
 - `font_awesome`: The font awesome file use for UI icons.
 - `label_spacing`: General label space.  
+- `label_line_spacing`: General vertical spacing between label and text.
 - `size_offset`: Status font offset.  
 - `cursor`: Cursor symbol.
 - `friend_bars`: Friend bar gauge symbol.
@@ -156,13 +162,14 @@ This start with `[theme.options]`.
 boot_animation = false
 boot_max_loops = 1
 boot_total_duration = 1
-screen_mode = "screen_saver"
-screen_saver = "show_logo"
+screen_mode = 'screen_saver'
+screen_saver = 'show_logo'
 second_screen_fps = 1
-second_screen_webui = false
-bg_fg_select = "manu"
-bg_mode = "normal"
-fg_mode = "normal"
+webui_fps = 1
+second_screen_webui = true
+bg_fg_select = 'manu'
+bg_mode = 'normal'
+fg_mode = 'normal'
 fg_image = ''
 bg_color = 'black'
 bg_image = ''
@@ -173,10 +180,12 @@ font_bold = 'DejaVuSansMono-Bold'
 status_font = 'DejaVuSansMono'
 font_awesome = ''
 size_offset = 5
-label_spacing = 9
+label_spacing = 9,
+label_line_spacing = 0,
 cursor = '❤'
 friend_bars = '▌'
 friend_no_bars = '│'
+base_text_color = ['black']
 main_text_color = ['lime']
 color_mode = ['P', 'P']
 ```
