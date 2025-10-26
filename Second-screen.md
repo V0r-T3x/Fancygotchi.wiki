@@ -1,5 +1,5 @@
 FancyDisplay is the display manager to prompt a new UI on the hardware display.
-There is three modes for the second screen system.
+There are three modes for the second screen system.
 ## The Screen saver mode.
 - Fancygotchi glitching logo
 <p align="center"><img alt="show_logo" src="https://github.com/user-attachments/assets/3862f859-1ebc-46b5-83d5-9fe8dff249ee" width="400px"></p>
